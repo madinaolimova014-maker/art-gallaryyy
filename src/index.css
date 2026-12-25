@@ -1,0 +1,161 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Alex Brush", cursive;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-ivory: #f8f5ee;
+  --color-parchment: #f1ebe0;
+  --color-linen: #e6dfd1;
+  --color-hairline: #d9d0c0;
+  --color-sage: #7c8f77;
+  --color-sage-deep: #53634f;
+  --color-sage-soft: #dfe5db;
+  --color-slate-blue: #7893ab;
+  --color-sky-wash: #d9e5ed;
+  --color-butter: #ece2bd;
+  --color-ink: #2b2823;
+  --color-ink-muted: #666055;
+  --color-gallery-dark: #141512;
+  --color-gallery-gold: #c9a863;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f8f5ee;
+    color: #2b2823;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  html.dark {
+    background-color: #141512;
+    color: #f0ebe0;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #f8f5ee;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 15% 10%, rgba(169, 194, 207, 0.22) 0%, transparent 60%),
+      radial-gradient(ellipse 70% 45% at 85% 15%, rgba(232, 221, 181, 0.24) 0%, transparent 58%),
+      radial-gradient(ellipse 65% 55% at 50% 90%, rgba(145, 168, 139, 0.14) 0%, transparent 65%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    overflow-x: clip;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  html.dark body {
+    background-color: #141512;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 15% 10%, rgba(86, 108, 126, 0.16) 0%, transparent 60%),
+      radial-gradient(ellipse 70% 45% at 85% 15%, rgba(168, 141, 82, 0.12) 0%, transparent 58%),
+      radial-gradient(ellipse 65% 55% at 50% 90%, rgba(88, 112, 82, 0.14) 0%, transparent 65%);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  button, a {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #53634f;
+    outline-offset: 2px;
+  }
+
+  html.dark :focus-visible {
+    outline-color: #c9a863;
+  }
+}
+
+.watercolor-paper {
+  background-color: #f8f5ee;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(147, 177, 194, 0.20) 0%, transparent 48%),
+    radial-gradient(circle at 88% 22%, rgba(233, 221, 178, 0.26) 0%, transparent 44%),
+    radial-gradient(circle at 46% 82%, rgba(143, 164, 136, 0.16) 0%, transparent 52%);
+  transition: background-color 0.3s ease;
+}
+
+.dark .watercolor-paper {
+  background-color: #141512;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(80, 104, 124, 0.18) 0%, transparent 48%),
+    radial-gradient(circle at 88% 22%, rgba(168, 141, 82, 0.13) 0%, transparent 44%),
+    radial-gradient(circle at 46% 82%, rgba(92, 114, 86, 0.15) 0%, transparent 52%);
+}
+
+.watercolor-sage-wash {
+  background: linear-gradient(135deg, rgba(223, 229, 219, 0.72) 0%, rgba(248, 245, 238, 0.92) 52%, rgba(217, 229, 237, 0.62) 100%);
+}
+
+.dark .watercolor-sage-wash {
+  background: linear-gradient(135deg, rgba(44, 52, 42, 0.88) 0%, rgba(29, 31, 27, 0.94) 52%, rgba(36, 46, 54, 0.82) 100%);
+}
+
+.watercolor-hero-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(248, 245, 238, 0.94) 0%,
+    rgba(248, 245, 238, 0.80) 34%,
+    rgba(232, 239, 242, 0.34) 64%,
+    rgba(248, 245, 238, 0.10) 100%
+  );
+}
+
+.dark .watercolor-hero-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(20, 21, 18, 0.95) 0%,
+    rgba(20, 21, 18, 0.80) 36%,
+    rgba(24, 28, 30, 0.42) 66%,
+    rgba(20, 21, 18, 0.18) 100%
+  );
+}
+
+.glass-panel {
+  background: rgba(248, 245, 238, 0.18);
+  backdrop-filter: blur(20px) saturate(135%);
+  -webkit-backdrop-filter: blur(20px) saturate(135%);
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  box-shadow: 0 18px 46px rgba(15, 14, 12, 0.28);
+}
+
+.glass-panel-dark {
+  background: rgba(20, 19, 17, 0.56);
+  backdrop-filter: blur(20px) saturate(130%);
+  -webkit-backdrop-filter: blur(20px) saturate(130%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.36);
+}
+
+.perspective-stage {
+  perspective: 1450px;
+  perspective-origin: 50% 48%;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Art Museum — Digital Art Gallery",
+  "description": "An editorial digital art museum featuring 32+ famous artists, an immersive 3D artwork carousel, curated collections, archives, museum shop, role-based access control, and an admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
