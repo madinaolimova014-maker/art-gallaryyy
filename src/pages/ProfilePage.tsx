@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Heart, LogOut, ShieldCheck } from 'lucide-react';
+import { ArrowRight, Heart, LogOut, ShieldCheck, ShoppingBag } from 'lucide-react';
 import { useAuth } from '../context/AuthContext.tsx';
 import { useGallery } from '../context/GalleryContext.tsx';
 import { usePreferences } from '../context/PreferencesContext.tsx';
@@ -88,7 +88,37 @@ export function ProfilePage() {
           </div>
         </div>
 
-        <div className="mt-10 grid gap-10 lg:grid-cols-12">
+        {/* Quick Museum Links for newly registered members */}
+        <div className="mt-7 flex flex-wrap gap-2.5">
+          <Link
+            to="/gallery"
+            className="inline-flex items-center gap-1.5 rounded-full bg-[#53634f] px-4 py-2 text-[13px] font-medium text-[#f8f5ee] hover:bg-[#42503e] dark:bg-[#c9a863] dark:text-[#181612] dark:hover:bg-[#dfc17e]"
+          >
+            {t('about.open3d')}
+            <ArrowRight className="h-3.5 w-3.5" />
+          </Link>
+          <Link
+            to="/collections"
+            className="inline-flex items-center gap-1.5 rounded-full border border-[#cfc5b2] bg-[#f8f5ee] px-4 py-2 text-[13px] font-medium text-[#2b2823] hover:bg-[#ebe4d5] dark:border-[#393d33] dark:bg-[#1e201b] dark:text-[#f0ebe0] dark:hover:bg-[#262922]"
+          >
+            {t('nav.collections')}
+          </Link>
+          <Link
+            to="/artists"
+            className="inline-flex items-center gap-1.5 rounded-full border border-[#cfc5b2] bg-[#f8f5ee] px-4 py-2 text-[13px] font-medium text-[#2b2823] hover:bg-[#ebe4d5] dark:border-[#393d33] dark:bg-[#1e201b] dark:text-[#f0ebe0] dark:hover:bg-[#262922]"
+          >
+            {t('nav.artists')}
+          </Link>
+          <Link
+            to="/shop"
+            className="inline-flex items-center gap-1.5 rounded-full border border-[#cfc5b2] bg-[#f8f5ee] px-4 py-2 text-[13px] font-medium text-[#2b2823] hover:bg-[#ebe4d5] dark:border-[#393d33] dark:bg-[#1e201b] dark:text-[#f0ebe0] dark:hover:bg-[#262922]"
+          >
+            <ShoppingBag className="h-3.5 w-3.5" />
+            {t('nav.shop')}
+          </Link>
+        </div>
+
+        <div className="mt-8 grid gap-10 lg:grid-cols-12">
           {/* Edit Profile */}
           <form
             onSubmit={handleSave}
@@ -136,9 +166,18 @@ export function ProfilePage() {
                 {t('profile.favorites')} ({favoriteArtworks.length})
               </h2>
               {favoriteArtworks.length === 0 ? (
-                <p className="mt-3 text-[14px] text-[#666055] dark:text-[#a8a296]">
-                  {t('profile.noFavorites')}
-                </p>
+                <div className="mt-4 rounded-2xl border border-[#dfd7c8] bg-[#f8f5ee]/80 p-6 dark:border-[#2e3129] dark:bg-[#1c1e1a]">
+                  <p className="text-[14px] text-[#666055] dark:text-[#a8a296]">
+                    {t('profile.noFavorites')}
+                  </p>
+                  <Link
+                    to="/gallery"
+                    className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-[#53634f] px-5 py-2 text-[13px] font-medium text-[#f8f5ee] hover:bg-[#42503e] dark:bg-[#c9a863] dark:text-[#181612] dark:hover:bg-[#dfc17e]"
+                  >
+                    {t('hero.enter3d')}
+                    <ArrowRight className="h-3.5 w-3.5" />
+                  </Link>
+                </div>
               ) : (
                 <div className="mt-5 grid gap-5 sm:grid-cols-2 md:grid-cols-3">
                   {favoriteArtworks.map((art) => (
@@ -181,9 +220,18 @@ export function ProfilePage() {
                 {t('profile.orders')} ({orders.length})
               </h2>
               {orders.length === 0 ? (
-                <p className="mt-3 text-[14px] text-[#666055] dark:text-[#a8a296]">
-                  {t('profile.noOrders')}
-                </p>
+                <div className="mt-4 rounded-2xl border border-[#dfd7c8] bg-[#f8f5ee]/80 p-6 dark:border-[#2e3129] dark:bg-[#1c1e1a]">
+                  <p className="text-[14px] text-[#666055] dark:text-[#a8a296]">
+                    {t('profile.noOrders')}
+                  </p>
+                  <Link
+                    to="/shop"
+                    className="mt-4 inline-flex items-center gap-1.5 rounded-full border border-[#cfc5b2] bg-white px-5 py-2 text-[13px] font-medium text-[#2b2823] hover:bg-[#ebe4d5] dark:border-[#393d33] dark:bg-[#22241f] dark:text-[#f0ebe0] dark:hover:bg-[#2c2f27]"
+                  >
+                    {t('cart.browseShop')}
+                    <ArrowRight className="h-3.5 w-3.5" />
+                  </Link>
+                </div>
               ) : (
                 <div className="mt-5 space-y-4">
                   {orders.map((order) => (

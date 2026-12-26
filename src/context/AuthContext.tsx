@@ -28,6 +28,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       const status = await museumApi.authStatus();
       setAdminSetupRequired(status.adminSetupRequired);
       setEnvAdminPasscodeConfigured(status.envAdminPasscodeConfigured);
+      if (status.user) {
+        setUser(status.user);
+      }
     } catch {
       // Keep current flags
     } finally {
@@ -64,6 +67,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const logout = useCallback(() => {
     setAuthToken(null);
     setUser(null);
+    museumApi.logout().catch(() => {
+      // Ignore network errors during logout
+    });
   }, []);
 
   const updateProfile = useCallback(async (payload: { name?: string; bio?: string }) => {

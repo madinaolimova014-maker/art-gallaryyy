@@ -21,12 +21,14 @@ const DEFAULT_AVATAR_PALETTES = [
 export class AuthService {
   constructor(private store: MuseumStore) {}
 
-  getStatus() {
+  getStatus(userId?: string) {
     const hasAdmin = this.store.db.adminClaimed || this.store.db.users.some((u) => u.role === 'ADMIN');
     const envConfigured = isEnvAdminPasscodeConfigured();
+    const currentUser = userId ? this.store.db.users.find((u) => u.id === userId) : undefined;
     return {
       adminSetupRequired: !hasAdmin && !envConfigured,
       envAdminPasscodeConfigured: envConfigured,
+      user: currentUser ? toPublicUser(currentUser) : null,
     };
   }
 

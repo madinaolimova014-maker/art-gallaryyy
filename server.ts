@@ -2,14 +2,16 @@ import 'dotenv/config';
 import express, { type NextFunction, type Request, type Response } from 'express';
 import path from 'path';
 import fs from 'fs';
-import swaggerUi from 'swagger-ui-express';
+import { fileURLToPath } from 'url';
 import { ZodError } from 'zod';
 import { MuseumStore } from './server/store.ts';
 import {
   HttpError,
   authenticateOptional,
+  clearSessionCookie,
   requireAuth,
   requireRoles,
+  setSessionCookie,
   type AuthedRequest,
 } from './server/auth.ts';
 import { AuthService } from './server/services/authService.ts';
@@ -84,13 +86,42 @@ export function createApp(customStore?: MuseumStore) {
   app.use(express.json({ limit: '1mb' }));
   app.use(authenticateOptional);
 
-  // Swagger API Docs
+  // Swagger API Docs (CDN-backed so it works identically on localhost, AI Studio, and Vercel serverless)
   app.get('/api/docs.json', (_req, res) => {
     res.json(openApiSpec);
   });
-  app.use('/api/docs', swaggerUi.serve, swaggerUi.setup(openApiSpec, {
-    customSiteTitle: 'Art Museum API Documentation',
-  }));
+  app.get(['/api/docs', '/api/docs/'], (_req, res) => {
+    res.type('html').send(`<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Art Museum API Documentation</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5.17.14/swagger-ui.css" />
+    <style>
+      body { margin: 0; background: #f8f5ee; }
+      .topbar { background-color: #2b2823 !important; }
+      .topbar .link { color: #f8f5ee !important; }
+    </style>
+  </head>
+  <body>
+    <div id="swagger-ui"></div>
+    <script src="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5.17.14/swagger-ui-bundle.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swagger-ui-dist@5.17.14/swagger-ui-standalone-preset.js"></script>
+    <script>
+      window.onload = function () {
+        window.ui = SwaggerUIBundle({
+          url: '/api/docs.json',
+          dom_id: '#swagger-ui',
+          deepLinking: true,
+          presets: [SwaggerUIBundle.presets.apis, SwaggerUIStandalonePreset],
+          layout: 'StandaloneLayout',
+        });
+      };
+    </script>
+  </body>
+</html>`);
+  });
 
   // Health
   app.get('/api/health', (_req, res) => {
@@ -103,27 +134,35 @@ export function createApp(customStore?: MuseumStore) {
   });
 
   // Auth
-  app.get('/api/auth/status', (_req, res) => {
-    res.json(authService.getStatus());
-  });
+  app.get('/api/auth/status', asyncHandler((req, res) => {
+    res.json(authService.getStatus(req.user?.sub));
+  }));
 
   app.post('/api/auth/register', asyncHandler((req, res) => {
     const dto = registerDto.parse(req.body);
     const result = authService.register(dto);
+    setSessionCookie(req, res, result.token);
     res.status(201).json(result);
   }));
 
   app.post('/api/auth/claim-admin', asyncHandler((req, res) => {
     const dto = claimAdminDto.parse(req.body);
     const result = authService.claimAdmin(dto);
+    setSessionCookie(req, res, result.token);
     res.status(201).json(result);
   }));
 
   app.post('/api/auth/login', asyncHandler((req, res) => {
     const dto = loginDto.parse(req.body);
     const result = authService.login(dto);
+    setSessionCookie(req, res, result.token);
     res.json(result);
   }));
+
+  app.post('/api/auth/logout', (req, res) => {
+    clearSessionCookie(req, res);
+    res.json({ ok: true });
+  });
 
   app.get('/api/auth/me', requireAuth, asyncHandler((req, res) => {
     res.json(authService.getMe(req.user!.sub));
@@ -406,7 +445,13 @@ async function startServer() {
   });
 }
 
-if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(import.meta.filename)) {
+const isDirectRun = Boolean(
+  process.argv[1] &&
+  import.meta.url &&
+  path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url))
+);
+
+if (isDirectRun) {
   startServer().catch((err) => {
     console.error('Failed to start server:', err);
     process.exit(1);

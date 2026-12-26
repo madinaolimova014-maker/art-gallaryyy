@@ -25,6 +25,7 @@ export function getAuthToken(): string | null {
 
 export const api = axios.create({
   baseURL: '/api',
+  withCredentials: true,
   headers: { 'Content-Type': 'application/json' },
 });
 
@@ -38,8 +39,12 @@ api.interceptors.request.use((config) => {
 export function getErrorMessage(err: unknown, fallback = 'Something went wrong.'): string {
   if (axios.isAxiosError(err)) {
     const data = err.response?.data as { error?: string; details?: { message: string }[] } | undefined;
-    if (data?.details?.length) return `${data.error ?? 'Validation error'}: ${data.details[0].message}`;
-    if (data?.error) return data.error;
+    if (data && typeof data === 'object') {
+      if (data.details?.length) return `${data.error ?? 'Validation error'}: ${data.details[0].message}`;
+      if (data.error) return data.error;
+    }
+    if (err.response?.status === 500) return 'Server error — please try again.';
+    if (err.response?.status === 404) return 'API endpoint not found.';
   }
   if (err instanceof Error) return err.message;
   return fallback;
@@ -47,13 +52,17 @@ export function getErrorMessage(err: unknown, fallback = 'Something went wrong.'
 
 export const museumApi = {
   // Auth
-  authStatus: () => api.get<{ adminSetupRequired: boolean; envAdminPasscodeConfigured: boolean }>('/auth/status').then((r) => r.data),
+  authStatus: () =>
+    api
+      .get<{ adminSetupRequired: boolean; envAdminPasscodeConfigured: boolean; user?: User | null }>('/auth/status')
+      .then((r) => r.data),
   register: (payload: { name: string; email: string; password: string }) =>
     api.post<{ token: string; user: User }>('/auth/register', payload).then((r) => r.data),
   claimAdmin: (payload: { name: string; email: string; password: string }) =>
     api.post<{ token: string; user: User }>('/auth/claim-admin', payload).then((r) => r.data),
   login: (payload: { email: string; password: string }) =>
     api.post<{ token: string; user: User }>('/auth/login', payload).then((r) => r.data),
+  logout: () => api.post<{ ok: boolean }>('/auth/logout').then((r) => r.data),
   me: () => api.get<User>('/auth/me').then((r) => r.data),
   updateProfile: (payload: { name?: string; bio?: string }) =>
     api.patch<User>('/auth/profile', payload).then((r) => r.data),

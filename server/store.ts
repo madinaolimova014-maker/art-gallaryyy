@@ -8,9 +8,11 @@ export class MuseumStore {
   private filePath: string | null;
 
   constructor(options?: { filePath?: string | null; initialData?: MuseumDatabase }) {
-    this.filePath = options?.filePath === undefined
-      ? path.resolve(process.cwd(), '.data', 'museum-store.json')
-      : options.filePath;
+    const defaultPath = process.env.VERCEL
+      ? path.join('/tmp', 'museum-store.json')
+      : path.resolve(process.cwd(), '.data', 'museum-store.json');
+
+    this.filePath = options?.filePath === undefined ? defaultPath : options.filePath;
 
     if (options?.initialData) {
       this.data = options.initialData;
@@ -40,13 +42,17 @@ export class MuseumStore {
 
   persist(): void {
     if (!this.filePath) return;
-    const dir = path.dirname(this.filePath);
-    if (!fs.existsSync(dir)) {
-      fs.mkdirSync(dir, { recursive: true });
+    try {
+      const dir = path.dirname(this.filePath);
+      if (!fs.existsSync(dir)) {
+        fs.mkdirSync(dir, { recursive: true });
+      }
+      const tmp = `${this.filePath}.tmp`;
+      fs.writeFileSync(tmp, JSON.stringify(this.data, null, 2), 'utf-8');
+      fs.renameSync(tmp, this.filePath);
+    } catch {
+      // Keep running in-memory if filesystem is read-only
     }
-    const tmp = `${this.filePath}.tmp`;
-    fs.writeFileSync(tmp, JSON.stringify(this.data, null, 2), 'utf-8');
-    fs.renameSync(tmp, this.filePath);
   }
 }
 

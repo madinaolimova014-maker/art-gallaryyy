@@ -24,18 +24,36 @@ export function AuthPage() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError(null);
+
+    const trimmedName = name.trim();
+    const trimmedEmail = email.trim();
+    const minPass = mode === 'claim-admin' ? 8 : mode === 'register' ? 6 : 1;
+
+    if (mode !== 'login' && trimmedName.length < 2) {
+      setError('Full name must be at least 2 characters.');
+      return;
+    }
+    if (!trimmedEmail || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmedEmail)) {
+      setError('Please enter a valid email address.');
+      return;
+    }
+    if (password.length < minPass) {
+      setError(`Password must be at least ${minPass} character${minPass === 1 ? '' : 's'}.`);
+      return;
+    }
+
     setSubmitting(true);
     try {
       if (mode === 'login') {
-        const user = await login(email, password);
+        const user = await login(trimmedEmail, password);
         notify(`Welcome back, ${user.name}.`, 'success');
         navigate(user.role === 'ADMIN' ? '/admin' : '/profile');
       } else if (mode === 'register') {
-        const user = await register(name, email, password);
+        const user = await register(trimmedName, trimmedEmail, password);
         notify(`Account created. Welcome, ${user.name}.`, 'success');
         navigate('/profile');
       } else {
-        const user = await claimAdmin(name, email, password);
+        const user = await claimAdmin(trimmedName, trimmedEmail, password);
         notify(`Administrator account claimed for ${user.name}.`, 'success');
         navigate('/admin');
       }
@@ -104,7 +122,7 @@ export function AuthPage() {
           )}
         </div>
 
-        <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+        <form onSubmit={handleSubmit} noValidate className="mt-6 space-y-4">
           {mode !== 'login' && (
             <label className="block">
               <span className="text-[12.5px] font-medium text-[#4d483f] dark:text-[#bfb9ac]">
@@ -138,7 +156,11 @@ export function AuthPage() {
 
           <label className="block">
             <span className="text-[12.5px] font-medium text-[#4d483f] dark:text-[#bfb9ac]">
-              {mode === 'claim-admin' ? `${t('auth.password')} (8+)` : t('auth.password')}
+              {mode === 'claim-admin'
+                ? `${t('auth.password')} (8+)`
+                : mode === 'register'
+                ? `${t('auth.password')} (6+)`
+                : t('auth.password')}
             </span>
             <input
               type="password"

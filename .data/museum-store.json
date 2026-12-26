@@ -1,0 +1,3119 @@
+{
+  "users": [],
+  "artists": [
+    {
+      "id": "artist-leonardo",
+      "slug": "leonardo-da-vinci",
+      "name": "Leonardo da Vinci",
+      "birthDate": "15 Apr 1452",
+      "deathDate": "02 May 1519",
+      "birthPlace": "Vinci, Republic of Florence",
+      "deathPlace": "Clos Lucé, Amboise, France",
+      "country": "Italy",
+      "movement": "High Renaissance",
+      "period": "Renaissance",
+      "bio": "Italian polymath of the High Renaissance whose work spanned painting, drawing, engineering, anatomy, optics, and architecture. Renowned for his mastery of sfumato and psychological subtlety.",
+      "quote": "Simplicity is the ultimate sophistication.",
+      "portraitUrl": "/src/assets/images/artist_leonardo_portrait_1797934718143.jpg",
+      "visual": {
+        "style": "renaissance",
+        "palette": [
+          "#283124",
+          "#6E5A3F",
+          "#B69D72",
+          "#171512"
+        ],
+        "motif": "figure"
+      },
+      "featured": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "artist-van-gogh",
+      "slug": "vincent-van-gogh",
+      "name": "Vincent van Gogh",
+      "birthDate": "30 Mar 1853",
+      "deathDate": "29 Jul 1890",
+      "birthPlace": "Zundert, Netherlands",
+      "deathPlace": "Auvers-sur-Oise, France",
+      "country": "Netherlands",
+      "movement": "Post-Impressionism",
+      "period": "19th Century",
+      "bio": "Dutch Post-Impressionist painter who created over 2,100 artworks in a decade, celebrated for expressive impasto brushwork, radiant color harmonies, and deep emotional immediacy.",
+      "quote": "I look at the stars and with all my being feel that I am a part of one of these stars.",
+      "portraitUrl": "/src/assets/images/artwork_starry_night_1797934717153.jpg",
+      "visual": {
+        "style": "nocturne",
+        "palette": [
+          "#1D3E78",
+          "#3F6EA8",
+          "#DFC05B",
+          "#1C2434"
+        ],
+        "motif": "spiral"
+      },
+      "featured": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "artist-monet",
+      "slug": "claude-monet",
+      "name": "Claude Monet",
+      "birthDate": "14 Nov 1840",
+      "deathDate": "05 Dec 1926",
+      "birthPlace": "Paris, France",
+      "deathPlace": "Giverny, France",
+      "country": "France",
+      "movement": "Impressionism",
+      "period": "19th Century",
+      "bio": "Founder of French Impressionist painting whose devotion to plein air observation transformed modern art. His Giverny water garden inspired some of the most serene paintings in history.",
+      "quote": "Color is my day-long obsession, joy and torment.",
+      "portraitUrl": "/src/assets/images/artwork_water_lilies_1797934717148.jpg",
+      "visual": {
+        "style": "watergarden",
+        "palette": [
+          "#7E9B89",
+          "#B9C8BE",
+          "#E7CBD1",
+          "#4C6458"
+        ],
+        "motif": "floral"
+      },
+      "featured": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "artist-anna-ancher",
+      "slug": "anna-ancher",
+      "name": "Anna Ancher",
+      "birthDate": "18 Aug 1859",
+      "deathDate": "15 Apr 1935",
+      "birthPlace": "Skagen, Denmark",
+      "deathPlace": "Skagen, Denmark",
+      "country": "Denmark",
+      "movement": "Impressionism",
+      "period": "19th Century",
+      "bio": "Leading Danish painter of the Skagen Painters colony, admired across Europe for her luminous sunlit interiors, intimate domestic scenes, and poetic treatment of northern daylight.",
+      "quote": "Sunlight through a blue curtain can hold an entire world of quiet colour.",
+      "portraitUrl": "/src/assets/images/hero_sunlit_window_1797934717133.jpg",
+      "visual": {
+        "style": "impressionism",
+        "palette": [
+          "#91B3C9",
+          "#E7E1CF",
+          "#9CAE8E",
+          "#E3CA79"
+        ],
+        "motif": "arch"
+      },
+      "featured": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "artist-vermeer",
+      "slug": "johannes-vermeer",
+      "name": "Johannes Vermeer",
+      "birthDate": "31 Oct 1632",
+      "deathDate": "15 Dec 1675",
+      "birthPlace": "Delft, Dutch Republic",
+      "deathPlace": "Delft, Dutch Republic",
+      "country": "Netherlands",
+      "movement": "Baroque",
+      "period": "17th Century",
+      "bio": "Dutch Golden Age master celebrated for rare, jewel-like domestic interiors illuminated by cool side windows, rendered with precious ultramarine lapis lazuli and translucent glazes.",
+      "quote": "Quiet light reveals the grace within ordinary rooms.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "baroque",
+        "palette": [
+          "#254E7A",
+          "#D7B34B",
+          "#E9E2D2",
+          "#26231F"
+        ],
+        "motif": "figure"
+      },
+      "featured": true,
+      "sortOrder": 5
+    },
+    {
+      "id": "artist-rembrandt",
+      "slug": "rembrandt-van-rijn",
+      "name": "Rembrandt van Rijn",
+      "birthDate": "15 Jul 1606",
+      "deathDate": "04 Oct 1669",
+      "birthPlace": "Leiden, Dutch Republic",
+      "deathPlace": "Amsterdam, Dutch Republic",
+      "country": "Netherlands",
+      "movement": "Baroque",
+      "period": "17th Century",
+      "bio": "Preeminent Dutch Golden Age painter and printmaker renowned for dramatic chiaroscuro lighting, deeply humane portraits, and nearly a hundred searching self-portraits.",
+      "quote": "Practice what you know, and it will help to make clear what now you do not know.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "baroque",
+        "palette": [
+          "#2E2116",
+          "#8B6235",
+          "#D6B076",
+          "#18120E"
+        ],
+        "motif": "figure"
+      },
+      "featured": true,
+      "sortOrder": 6
+    },
+    {
+      "id": "artist-michelangelo",
+      "slug": "michelangelo-buonarroti",
+      "name": "Michelangelo Buonarroti",
+      "birthDate": "06 Mar 1475",
+      "deathDate": "18 Feb 1564",
+      "birthPlace": "Caprese, Republic of Florence",
+      "deathPlace": "Rome, Papal States",
+      "country": "Italy",
+      "movement": "High Renaissance",
+      "period": "Renaissance",
+      "bio": "Florentine sculptor, painter, architect, and poet whose monumental vision defined Western art, crowned by the marble David and the sweeping frescoes of the Sistine Chapel ceiling.",
+      "quote": "I saw the angel in the marble and carved until I set him free.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "renaissance",
+        "palette": [
+          "#A68B6B",
+          "#D9CBB5",
+          "#5D4C3E",
+          "#3A312A"
+        ],
+        "motif": "arch"
+      },
+      "featured": true,
+      "sortOrder": 7
+    },
+    {
+      "id": "artist-picasso",
+      "slug": "pablo-picasso",
+      "name": "Pablo Picasso",
+      "birthDate": "25 Oct 1881",
+      "deathDate": "08 Apr 1973",
+      "birthPlace": "Málaga, Spain",
+      "deathPlace": "Mougins, France",
+      "country": "Spain",
+      "movement": "Cubism",
+      "period": "Modern Era",
+      "bio": "Spanish painter and sculptor who co-founded Cubism and reshaped twentieth-century visual language through his Blue Period, Rose Period, analytic forms, and bold anti-war murals.",
+      "quote": "Every child is an artist. The problem is how to remain an artist once we grow up.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "cubism",
+        "palette": [
+          "#4A6A82",
+          "#C9A882",
+          "#E4DDD0",
+          "#2E353A"
+        ],
+        "motif": "geometric"
+      },
+      "featured": true,
+      "sortOrder": 8
+    },
+    {
+      "id": "artist-klimt",
+      "slug": "gustav-klimt",
+      "name": "Gustav Klimt",
+      "birthDate": "14 Jul 1862",
+      "deathDate": "06 Feb 1918",
+      "birthPlace": "Baumgarten, Austria",
+      "deathPlace": "Vienna, Austria",
+      "country": "Austria",
+      "movement": "Symbolism",
+      "period": "Modern Era",
+      "bio": "Austrian symbolist painter and leader of the Vienna Secession, celebrated for ornate gilded canvases combining Byzantine mosaic brilliance with sensuous flowing line.",
+      "quote": "Art is a line around your thoughts.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "goldleaf",
+        "palette": [
+          "#B9933C",
+          "#E4CB7E",
+          "#4F5A45",
+          "#2F291E"
+        ],
+        "motif": "geometric"
+      },
+      "featured": true,
+      "sortOrder": 9
+    },
+    {
+      "id": "artist-kahlo",
+      "slug": "frida-kahlo",
+      "name": "Frida Kahlo",
+      "birthDate": "06 Jul 1907",
+      "deathDate": "13 Jul 1954",
+      "birthPlace": "Coyoacán, Mexico City, Mexico",
+      "deathPlace": "Coyoacán, Mexico City, Mexico",
+      "country": "Mexico",
+      "movement": "Surrealism",
+      "period": "Modern Era",
+      "bio": "Mexican painter revered for fiercely intimate self-portraits weaving indigenous Mexican heritage, botanical symbolism, identity, resilience, and vivid poetic color.",
+      "quote": "I paint flowers so they will not die.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "botanical",
+        "palette": [
+          "#355E4B",
+          "#B84A47",
+          "#D6B159",
+          "#243028"
+        ],
+        "motif": "floral"
+      },
+      "featured": true,
+      "sortOrder": 10
+    },
+    {
+      "id": "artist-dali",
+      "slug": "salvador-dali",
+      "name": "Salvador Dalí",
+      "birthDate": "11 May 1904",
+      "deathDate": "23 Jan 1989",
+      "birthPlace": "Figueres, Catalonia, Spain",
+      "deathPlace": "Figueres, Catalonia, Spain",
+      "country": "Spain",
+      "movement": "Surrealism",
+      "period": "Modern Era",
+      "bio": "Spanish Surrealist virtuoso celebrated for dreamlike desert landscapes, uncanny precision, melting timepieces, and theatrical explorations of memory and perception.",
+      "quote": "Intelligence without ambition is a bird without wings.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "surrealism",
+        "palette": [
+          "#C9A46E",
+          "#7FA1B5",
+          "#463C34",
+          "#E6CFA0"
+        ],
+        "motif": "horizon"
+      },
+      "featured": false,
+      "sortOrder": 11
+    },
+    {
+      "id": "artist-botticelli",
+      "slug": "sandro-botticelli",
+      "name": "Sandro Botticelli",
+      "birthDate": "01 Mar 1445",
+      "deathDate": "17 May 1510",
+      "birthPlace": "Florence, Republic of Florence",
+      "deathPlace": "Florence, Republic of Florence",
+      "country": "Italy",
+      "movement": "Early Renaissance",
+      "period": "Renaissance",
+      "bio": "Florentine master of the Early Renaissance whose graceful linear rhythms, mythological allegories, and pale sea-foam palettes epitomize humanist beauty.",
+      "quote": "Grace moves where line and breeze agree.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "renaissance",
+        "palette": [
+          "#9EB8B3",
+          "#DFC6A6",
+          "#8DA27E",
+          "#625648"
+        ],
+        "motif": "waves"
+      },
+      "featured": false,
+      "sortOrder": 12
+    },
+    {
+      "id": "artist-raphael",
+      "slug": "raphael-sanzio",
+      "name": "Raphael",
+      "birthDate": "06 Apr 1483",
+      "deathDate": "06 Apr 1520",
+      "birthPlace": "Urbino, Italy",
+      "deathPlace": "Rome, Papal States",
+      "country": "Italy",
+      "movement": "High Renaissance",
+      "period": "Renaissance",
+      "bio": "High Renaissance painter and architect admired for serene clarity, harmonious composition, radiant frescoes in the Vatican Stanze, and luminous Madonnas.",
+      "quote": "To paint well is to balance heaven, architecture, and tenderness.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "renaissance",
+        "palette": [
+          "#6D8EAA",
+          "#D8B99B",
+          "#9E5C50",
+          "#4D453B"
+        ],
+        "motif": "arch"
+      },
+      "featured": false,
+      "sortOrder": 13
+    },
+    {
+      "id": "artist-degas",
+      "slug": "edgar-degas",
+      "name": "Edgar Degas",
+      "birthDate": "19 Jul 1834",
+      "deathDate": "27 Sep 1917",
+      "birthPlace": "Paris, France",
+      "deathPlace": "Paris, France",
+      "country": "France",
+      "movement": "Impressionism",
+      "period": "19th Century",
+      "bio": "French painter, sculptor, and pastelist renowned for asymmetric stage compositions capturing ballet dancers in rehearsal, warm footlights, and candid motion.",
+      "quote": "Art is not what you see, but what you make others see.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "impressionism",
+        "palette": [
+          "#D4B8A8",
+          "#7D959C",
+          "#E6DFD2",
+          "#524943"
+        ],
+        "motif": "figure"
+      },
+      "featured": false,
+      "sortOrder": 14
+    },
+    {
+      "id": "artist-manet",
+      "slug": "edouard-manet",
+      "name": "Édouard Manet",
+      "birthDate": "23 Jan 1832",
+      "deathDate": "30 Apr 1883",
+      "birthPlace": "Paris, France",
+      "deathPlace": "Paris, France",
+      "country": "France",
+      "movement": "Realism",
+      "period": "19th Century",
+      "bio": "Pivotal French modernist who bridged Realism and Impressionism by depicting contemporary Parisian cafés, gardens, and luminous coastal scenes with bold brushwork.",
+      "quote": "There are no lines in nature, only areas of colour.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "impressionism",
+        "palette": [
+          "#5A6A57",
+          "#DFD5C3",
+          "#A97A64",
+          "#2F302D"
+        ],
+        "motif": "still-life"
+      },
+      "featured": false,
+      "sortOrder": 15
+    },
+    {
+      "id": "artist-renoir",
+      "slug": "pierre-auguste-renoir",
+      "name": "Pierre-Auguste Renoir",
+      "birthDate": "25 Feb 1841",
+      "deathDate": "03 Dec 1919",
+      "birthPlace": "Limoges, France",
+      "deathPlace": "Cagnes-sur-Mer, France",
+      "country": "France",
+      "movement": "Impressionism",
+      "period": "19th Century",
+      "bio": "Leading French Impressionist celebrated for warm, joyful renderings of dappled sunlight filtering onto gardens, boating luncheons, and luminous portraits.",
+      "quote": "A painting should be a lovable thing, joyous and pretty.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "impressionism",
+        "palette": [
+          "#DFB4A0",
+          "#7E94A8",
+          "#C6D29E",
+          "#57483F"
+        ],
+        "motif": "floral"
+      },
+      "featured": false,
+      "sortOrder": 16
+    },
+    {
+      "id": "artist-matisse",
+      "slug": "henri-matisse",
+      "name": "Henri Matisse",
+      "birthDate": "31 Dec 1869",
+      "deathDate": "03 Nov 1954",
+      "birthPlace": "Le Cateau-Cambrésis, France",
+      "deathPlace": "Nice, France",
+      "country": "France",
+      "movement": "Fauvism",
+      "period": "Modern Era",
+      "bio": "French visual artist known for expressive color, fluid line drawing, Fauvist vibrancy, and late-career painted paper cut-outs uniting form and joy.",
+      "quote": "Creativity takes courage.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "modern",
+        "palette": [
+          "#4A7BA7",
+          "#D67B58",
+          "#7FA57C",
+          "#EFE9DC"
+        ],
+        "motif": "floral"
+      },
+      "featured": false,
+      "sortOrder": 17
+    },
+    {
+      "id": "artist-okeeffe",
+      "slug": "georgia-okeeffe",
+      "name": "Georgia O'Keeffe",
+      "birthDate": "15 Nov 1887",
+      "deathDate": "06 Mar 1986",
+      "birthPlace": "Sun Prairie, Wisconsin, USA",
+      "deathPlace": "Santa Fe, New Mexico, USA",
+      "country": "United States",
+      "movement": "Modernism",
+      "period": "Modern Era",
+      "bio": "Pioneer of American modernism celebrated for enlarged close-up blossoms, sun-bleached New Mexico landscapes, and serene abstractions of natural form.",
+      "quote": "I found I could say things with color and shapes that I could not say any other way.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "botanical",
+        "palette": [
+          "#DFD8CF",
+          "#C9A5A2",
+          "#97A894",
+          "#6E5A4F"
+        ],
+        "motif": "floral"
+      },
+      "featured": false,
+      "sortOrder": 18
+    },
+    {
+      "id": "artist-hokusai",
+      "slug": "katsushika-hokusai",
+      "name": "Katsushika Hokusai",
+      "birthDate": "31 Oct 1760",
+      "deathDate": "10 May 1849",
+      "birthPlace": "Edo (Tokyo), Japan",
+      "deathPlace": "Edo (Tokyo), Japan",
+      "country": "Japan",
+      "movement": "Ukiyo-e",
+      "period": "19th Century",
+      "bio": "Japanese ukiyo-e painter and woodblock printmaker famed for Thirty-Six Views of Mount Fuji, whose crisp Prussian-blue waves deeply influenced European Impressionists.",
+      "quote": "From the age of six I had a mania for drawing the shapes of things.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "wave",
+        "palette": [
+          "#1F4A73",
+          "#7DA4B8",
+          "#EAE2D0",
+          "#B39972"
+        ],
+        "motif": "waves"
+      },
+      "featured": false,
+      "sortOrder": 19
+    },
+    {
+      "id": "artist-cezanne",
+      "slug": "paul-cezanne",
+      "name": "Paul Cézanne",
+      "birthDate": "19 Jan 1839",
+      "deathDate": "22 Oct 1906",
+      "birthPlace": "Aix-en-Provence, France",
+      "deathPlace": "Aix-en-Provence, France",
+      "country": "France",
+      "movement": "Post-Impressionism",
+      "period": "19th Century",
+      "bio": "Post-Impressionist master whose geometric planes and structured brushstrokes of Mont Sainte-Victoire and Provençal still lifes formed the bridge to Cubism.",
+      "quote": "Treat nature by means of the cylinder, the sphere, and the cone.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "landscape",
+        "palette": [
+          "#7B99AC",
+          "#B5A87E",
+          "#839871",
+          "#5D564A"
+        ],
+        "motif": "horizon"
+      },
+      "featured": false,
+      "sortOrder": 20
+    },
+    {
+      "id": "artist-caravaggio",
+      "slug": "michelangelo-merisi-da-caravaggio",
+      "name": "Caravaggio",
+      "birthDate": "29 Sep 1571",
+      "deathDate": "18 Jul 1610",
+      "birthPlace": "Milan, Italy",
+      "deathPlace": "Porto Ercole, Tuscany, Italy",
+      "country": "Italy",
+      "movement": "Baroque",
+      "period": "17th Century",
+      "bio": "Revolutionary Baroque master whose intense tenebrism, theatrical light beams, and uncompromising naturalism transformed European painting forever.",
+      "quote": "Truth lives where sudden light pierces the dark.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "baroque",
+        "palette": [
+          "#1F1814",
+          "#9A5A3A",
+          "#D6B985",
+          "#3A2C22"
+        ],
+        "motif": "still-life"
+      },
+      "featured": false,
+      "sortOrder": 21
+    },
+    {
+      "id": "artist-turner",
+      "slug": "j-m-w-turner",
+      "name": "J. M. W. Turner",
+      "birthDate": "23 Apr 1775",
+      "deathDate": "19 Dec 1851",
+      "birthPlace": "London, England",
+      "deathPlace": "Chelsea, London, England",
+      "country": "United Kingdom",
+      "movement": "Romanticism",
+      "period": "19th Century",
+      "bio": "English Romantic painter and watercolorist celebrated as the painter of light for luminous seascapes, golden storms, and atmospheric horizons foreshadowing abstraction.",
+      "quote": "The sun is God.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "landscape",
+        "palette": [
+          "#DFBA74",
+          "#97A8B0",
+          "#C9895B",
+          "#4B5056"
+        ],
+        "motif": "sun"
+      },
+      "featured": false,
+      "sortOrder": 22
+    },
+    {
+      "id": "artist-friedrich",
+      "slug": "caspar-david-friedrich",
+      "name": "Caspar David Friedrich",
+      "birthDate": "05 Sep 1774",
+      "deathDate": "07 May 1840",
+      "birthPlace": "Greifswald, Germany",
+      "deathPlace": "Dresden, Germany",
+      "country": "Germany",
+      "movement": "Romanticism",
+      "period": "19th Century",
+      "bio": "Foremost German Romantic landscape painter whose misty alpine vistas, moonlit harbors, and contemplative lone figures evoke quiet wonder before nature.",
+      "quote": "The artist should paint not only what he sees before him, but also what he sees within him.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "landscape",
+        "palette": [
+          "#6D7F85",
+          "#B9C4C4",
+          "#4B524C",
+          "#D8CEB8"
+        ],
+        "motif": "horizon"
+      },
+      "featured": false,
+      "sortOrder": 23
+    },
+    {
+      "id": "artist-gentileschi",
+      "slug": "artemisia-gentileschi",
+      "name": "Artemisia Gentileschi",
+      "birthDate": "08 Jul 1593",
+      "deathDate": "1653",
+      "birthPlace": "Rome, Papal States",
+      "deathPlace": "Naples, Italy",
+      "country": "Italy",
+      "movement": "Baroque",
+      "period": "17th Century",
+      "bio": "Celebrated Italian Baroque painter and first woman admitted to the Accademia di Arte del Disegno in Florence, renowned for commanding dramatic compositions.",
+      "quote": "I will show your illustrious lordship what a woman can do.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "baroque",
+        "palette": [
+          "#2F231E",
+          "#9B4840",
+          "#D4A85B",
+          "#233040"
+        ],
+        "motif": "figure"
+      },
+      "featured": false,
+      "sortOrder": 24
+    },
+    {
+      "id": "artist-munch",
+      "slug": "edvard-munch",
+      "name": "Edvard Munch",
+      "birthDate": "12 Dec 1863",
+      "deathDate": "23 Jan 1944",
+      "birthPlace": "Ådalsbruk, Norway",
+      "deathPlace": "Oslo, Norway",
+      "country": "Norway",
+      "movement": "Expressionism",
+      "period": "Modern Era",
+      "bio": "Norwegian Expressionist painter whose lyrical dusk skies, undulating fjord lines, and deeply psychological motifs profoundly shaped modern European art.",
+      "quote": "Nature is not only all that is visible to the eye; it also includes the inner pictures of the soul.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "nocturne",
+        "palette": [
+          "#C87B50",
+          "#384D6B",
+          "#DFBC6B",
+          "#262C36"
+        ],
+        "motif": "waves"
+      },
+      "featured": false,
+      "sortOrder": 25
+    },
+    {
+      "id": "artist-kandinsky",
+      "slug": "wassily-kandinsky",
+      "name": "Wassily Kandinsky",
+      "birthDate": "16 Dec 1866",
+      "deathDate": "13 Dec 1944",
+      "birthPlace": "Moscow, Russia",
+      "deathPlace": "Neuilly-sur-Seine, France",
+      "country": "Russia",
+      "movement": "Abstract Art",
+      "period": "Modern Era",
+      "bio": "Pioneering painter and art theorist widely credited with creating some of the first purely abstract compositions, likening pigments and lines to musical symphonies.",
+      "quote": "Color is the keyboard, the eyes are the harmonies, the soul is the piano.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "abstract",
+        "palette": [
+          "#4C7295",
+          "#D6B152",
+          "#B5634D",
+          "#E8E2D4"
+        ],
+        "motif": "geometric"
+      },
+      "featured": false,
+      "sortOrder": 26
+    },
+    {
+      "id": "artist-magritte",
+      "slug": "rene-magritte",
+      "name": "René Magritte",
+      "birthDate": "21 Nov 1898",
+      "deathDate": "15 Aug 1967",
+      "birthPlace": "Lessines, Belgium",
+      "deathPlace": "Brussels, Belgium",
+      "country": "Belgium",
+      "movement": "Surrealism",
+      "period": "Modern Era",
+      "bio": "Belgian Surrealist master famed for witty, poetically serene paintings placing ordinary clouds, bowler hats, windows, and apples in mysterious juxtapositions.",
+      "quote": "Everything we see hides another thing.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "surrealism",
+        "palette": [
+          "#7FA3C2",
+          "#E5ECEF",
+          "#5E7C5A",
+          "#2F363B"
+        ],
+        "motif": "arch"
+      },
+      "featured": false,
+      "sortOrder": 27
+    },
+    {
+      "id": "artist-velazquez",
+      "slug": "diego-velazquez",
+      "name": "Diego Velázquez",
+      "birthDate": "06 Jun 1599",
+      "deathDate": "06 Aug 1660",
+      "birthPlace": "Seville, Spain",
+      "deathPlace": "Madrid, Spain",
+      "country": "Spain",
+      "movement": "Baroque",
+      "period": "17th Century",
+      "bio": "Leading court painter of the Spanish Golden Age whose breathtaking tonal mastery and spatial layering in Las Meninas continue to inspire artists worldwide.",
+      "quote": "Light gives dignity to every quiet gesture.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "baroque",
+        "palette": [
+          "#4C3F34",
+          "#9F866B",
+          "#C7B8A2",
+          "#261E18"
+        ],
+        "motif": "arch"
+      },
+      "featured": false,
+      "sortOrder": 28
+    },
+    {
+      "id": "artist-seurat",
+      "slug": "georges-seurat",
+      "name": "Georges Seurat",
+      "birthDate": "02 Dec 1859",
+      "deathDate": "29 Mar 1891",
+      "birthPlace": "Paris, France",
+      "deathPlace": "Paris, France",
+      "country": "France",
+      "movement": "Post-Impressionism",
+      "period": "19th Century",
+      "bio": "French pioneer of Neo-Impressionism and Pointillism who composed shimmering sunlit parks and riverbanks from thousands of calibrated dots of pure pigment.",
+      "quote": "Originality depends only on the character of the drawing and the vision peculiar to each artist.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "impressionism",
+        "palette": [
+          "#829E73",
+          "#96B2C9",
+          "#DFD39E",
+          "#5F715D"
+        ],
+        "motif": "horizon"
+      },
+      "featured": false,
+      "sortOrder": 29
+    },
+    {
+      "id": "artist-sargent",
+      "slug": "john-singer-sargent",
+      "name": "John Singer Sargent",
+      "birthDate": "12 Jan 1856",
+      "deathDate": "14 Apr 1925",
+      "birthPlace": "Florence, Grand Duchy of Tuscany",
+      "deathPlace": "London, England",
+      "country": "United States",
+      "movement": "Realism",
+      "period": "19th Century",
+      "bio": "Cosmopolitan portraitist and luminous watercolorist acclaimed for fluid brushwork, shimmering silk drapery, and sun-dappled Venetian and alpine sketches.",
+      "quote": "You cannot do sketches enough. Sketch everything and keep your curiosity fresh.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "impressionism",
+        "palette": [
+          "#D8D2C6",
+          "#8DA5B5",
+          "#B59B78",
+          "#44464A"
+        ],
+        "motif": "figure"
+      },
+      "featured": false,
+      "sortOrder": 30
+    },
+    {
+      "id": "artist-morisot",
+      "slug": "berthe-morisot",
+      "name": "Berthe Morisot",
+      "birthDate": "14 Jan 1841",
+      "deathDate": "02 Mar 1895",
+      "birthPlace": "Bourges, France",
+      "deathPlace": "Paris, France",
+      "country": "France",
+      "movement": "Impressionism",
+      "period": "19th Century",
+      "bio": "Founding member of the Impressionist group praised for feathery silver-ivory brushwork, sunlit coastal gardens, and intimate family scenes.",
+      "quote": "My ambition is limited to the desire to capture something transient.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "watergarden",
+        "palette": [
+          "#DCE1DC",
+          "#9DB0A8",
+          "#D9BEB8",
+          "#75827C"
+        ],
+        "motif": "floral"
+      },
+      "featured": false,
+      "sortOrder": 31
+    },
+    {
+      "id": "artist-hopper",
+      "slug": "edward-hopper",
+      "name": "Edward Hopper",
+      "birthDate": "22 Jul 1882",
+      "deathDate": "15 May 1967",
+      "birthPlace": "Nyack, New York, USA",
+      "deathPlace": "New York City, USA",
+      "country": "United States",
+      "movement": "Realism",
+      "period": "Modern Era",
+      "bio": "American realist painter celebrated for geometric shafts of afternoon sunlight, coastal lighthouses, and poetic meditations on quiet modern solitude.",
+      "quote": "If I could say it in words there would be no reason to paint.",
+      "portraitUrl": null,
+      "visual": {
+        "style": "modern",
+        "palette": [
+          "#4A696E",
+          "#DFC58B",
+          "#8C6248",
+          "#263338"
+        ],
+        "motif": "arch"
+      },
+      "featured": false,
+      "sortOrder": 32
+    }
+  ],
+  "artworks": [
+    {
+      "id": "art-starry-night",
+      "slug": "the-starry-night",
+      "title": "The Starry Night",
+      "artistId": "artist-van-gogh",
+      "artistName": "Vincent van Gogh",
+      "year": 1889,
+      "yearDisplay": "June 1889",
+      "period": "19th Century",
+      "movement": "Post-Impressionism",
+      "country": "Netherlands",
+      "medium": "Oil on canvas",
+      "dimensions": "73.7 × 92.1 cm",
+      "location": "Museum of Modern Art, New York",
+      "description": "Painted from the east-facing window of Van Gogh’s room at Saint-Rémy-de-Provence, turbulent cobalt clouds swirl around luminous stars above a quiet sleeping village.",
+      "historicalBackground": "Composed in June 1889 during Van Gogh’s voluntary stay at the Saint-Paul-de-Mausole asylum. While the hills reflect the Alpilles visible from his room, the idealized steeple echoes his Dutch homeland.",
+      "interestingFacts": [
+        "Van Gogh painted over 150 canvases during his single year in Saint-Rémy.",
+        "The bright morning star visible beside the cypress tree is widely identified as Venus.",
+        "Physicists have observed that the swirling eddies remarkably mirror natural fluid turbulence."
+      ],
+      "quote": "I look at the stars and with all my being feel that I am a part of one of these stars.",
+      "imageUrl": "/src/assets/images/artwork_starry_night_1797934717153.jpg",
+      "visual": {
+        "style": "nocturne",
+        "palette": [
+          "#1D3E78",
+          "#3F6EA8",
+          "#DFC05B",
+          "#1C2434"
+        ],
+        "motif": "spiral"
+      },
+      "collectionIds": [
+        "col-post-impressionism",
+        "col-landscapes",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": true,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-water-lilies",
+      "slug": "water-lilies",
+      "title": "Water Lilies",
+      "artistId": "artist-monet",
+      "artistName": "Claude Monet",
+      "year": 1906,
+      "yearDisplay": "1906",
+      "period": "19th Century",
+      "movement": "Impressionism",
+      "country": "France",
+      "medium": "Oil on canvas",
+      "dimensions": "89.9 × 94.1 cm",
+      "location": "Art Institute of Chicago",
+      "description": "By eliminating the horizon line, Monet immerses the viewer directly into the shimmering reflections of his lily pond at Giverny, blending sky, willow shadows, and floating blooms.",
+      "historicalBackground": "Part of a monumental series of roughly 250 oil paintings devoted to his carefully cultivated water garden in Normandy during the last three decades of his life.",
+      "interestingFacts": [
+        "Monet diverted part of the Epte river to nourish the pond he lovingly tended.",
+        "He worked on up to a dozen canvases simultaneously as the daylight shifted.",
+        "These late reflections paved the way for twentieth-century abstract painting."
+      ],
+      "quote": "I want to paint the air in which the bridge, the house, and the boat are to be found.",
+      "imageUrl": "/src/assets/images/artwork_water_lilies_1797934717148.jpg",
+      "visual": {
+        "style": "watergarden",
+        "palette": [
+          "#7E9B89",
+          "#B9C8BE",
+          "#E7CBD1",
+          "#4C6458"
+        ],
+        "motif": "floral"
+      },
+      "collectionIds": [
+        "col-impressionism",
+        "col-landscapes",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": true,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-mona-lisa",
+      "slug": "mona-lisa",
+      "title": "Mona Lisa",
+      "artistId": "artist-leonardo",
+      "artistName": "Leonardo da Vinci",
+      "year": 1503,
+      "yearDisplay": "c. 1503–1519",
+      "period": "Renaissance",
+      "movement": "High Renaissance",
+      "country": "Italy",
+      "medium": "Oil on poplar panel",
+      "dimensions": "77 × 53 cm",
+      "location": "Musée du Louvre, Paris",
+      "description": "A half-length portrait celebrated for its subtle sfumato transitions, enigmatic smile, pyramidal poise, and atmospheric winding valley receding into misty blue mountains.",
+      "historicalBackground": "Commissioned in Florence as a portrait of Lisa Gherardini, wife of merchant Francesco del Giocondo. Leonardo carried the panel with him to France, refining its delicate glazes until his final years.",
+      "interestingFacts": [
+        "Infrared scans reveal multiple delicate revisions beneath the final veil of pigment.",
+        "The Italian title, La Gioconda, plays on both her married name and “the cheerful one.”",
+        "Painted on thin Lombardy poplar wood rather than stretched linen canvas."
+      ],
+      "quote": "A good painter has two chief objects to paint: man and the intention of his soul.",
+      "imageUrl": "/src/assets/images/artwork_renaissance_portrait_1797934718690.jpg",
+      "visual": {
+        "style": "renaissance",
+        "palette": [
+          "#394235",
+          "#8C7452",
+          "#C9B38C",
+          "#1D1A16"
+        ],
+        "motif": "figure"
+      },
+      "collectionIds": [
+        "col-renaissance",
+        "col-portraits",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": true,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-sunlight-blue-room",
+      "slug": "sunlight-in-the-blue-room",
+      "title": "Sunlight in the Blue Room",
+      "artistId": "artist-anna-ancher",
+      "artistName": "Anna Ancher",
+      "year": 1891,
+      "yearDisplay": "1891",
+      "period": "19th Century",
+      "movement": "Impressionism",
+      "country": "Denmark",
+      "medium": "Oil on canvas",
+      "dimensions": "65.2 × 58.8 cm",
+      "location": "Skagens Museum, Denmark",
+      "description": "Morning sunshine streams softly past pale azure linen curtains, warming lace drapery, wildflowers in blue porcelain, and quiet sage-green timber walls in Ancher’s childhood home.",
+      "historicalBackground": "Created at Brøndums Hotel in Skagen, where northern coastal light met tranquil domestic architecture. Ancher often returned to this room to explore how sunlight shifts across blue pigment.",
+      "interestingFacts": [
+        "The blue room belonged to Anna Ancher’s grandmother at Brøndums Hotel.",
+        "Ancher chose serene unpopulated interiors so light itself serves as the central subject.",
+        "Her delicate northern palette anticipated modern Scandinavian design sensibilities."
+      ],
+      "quote": "Light transforms even the simplest corner into a painted poem.",
+      "imageUrl": "/src/assets/images/hero_sunlit_window_1797934717133.jpg",
+      "visual": {
+        "style": "impressionism",
+        "palette": [
+          "#91B3C9",
+          "#E7E1CF",
+          "#9CAE8E",
+          "#E3CA79"
+        ],
+        "motif": "arch"
+      },
+      "collectionIds": [
+        "col-impressionism",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": true,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-lady-ermine",
+      "slug": "lady-with-an-ermine",
+      "title": "Lady with an Ermine",
+      "artistId": "artist-leonardo",
+      "artistName": "Leonardo da Vinci",
+      "year": 1489,
+      "yearDisplay": "c. 1489–1491",
+      "period": "Renaissance",
+      "movement": "High Renaissance",
+      "country": "Italy",
+      "medium": "Oil on walnut panel",
+      "dimensions": "54 × 39 cm",
+      "location": "Czartoryski Museum, Kraków",
+      "description": "Cecilia Gallerani turns attentively in three-quarter poise holding a sinuous white ermine, uniting anatomical accuracy with delicate warmth and luminous dark ground.",
+      "historicalBackground": "Painted while Leonardo served Ludovico Sforza, Duke of Milan. The ermine alludes both to purity and to the Greek word galê, echoing Gallerani’s surname.",
+      "interestingFacts": [
+        "One of only four surviving female portraits painted by Leonardo da Vinci.",
+        "Technical imaging shows Leonardo originally painted the portrait without the ermine.",
+        "Her hand displays masterful tendon and knuckle observation drawn from anatomical study."
+      ],
+      "quote": "Learning never exhausts the mind.",
+      "imageUrl": "/src/assets/images/artist_leonardo_portrait_1797934718143.jpg",
+      "visual": {
+        "style": "renaissance",
+        "palette": [
+          "#252720",
+          "#7D6041",
+          "#D9C8AE",
+          "#141210"
+        ],
+        "motif": "figure"
+      },
+      "collectionIds": [
+        "col-renaissance",
+        "col-portraits",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-last-supper",
+      "slug": "the-last-supper",
+      "title": "The Last Supper",
+      "artistId": "artist-leonardo",
+      "artistName": "Leonardo da Vinci",
+      "year": 1498,
+      "yearDisplay": "1495–1498",
+      "period": "Renaissance",
+      "movement": "High Renaissance",
+      "country": "Italy",
+      "medium": "Tempera and oil on gesso wall",
+      "dimensions": "460 × 880 cm",
+      "location": "Santa Maria delle Grazie, Milan",
+      "description": "A monumental mural capturing exact psychological resonance across twelve figures gathered around a long linen table framed by classical coffered perspective.",
+      "historicalBackground": "Commissioned for the refectory of the Dominican convent in Milan. Leonardo experimented with dry-wall oil and tempera layers to achieve oil-like luminous depth.",
+      "interestingFacts": [
+        "The vanishing point of the entire architectural ceiling converges behind the central head.",
+        "Leonardo grouped the twelve disciples in balanced trios echoing musical chords.",
+        "A careful restoration completed in 1999 recovered delicate original pigment tones."
+      ],
+      "quote": "Details make perfection, and perfection is not a detail.",
+      "imageUrl": null,
+      "visual": {
+        "style": "renaissance",
+        "palette": [
+          "#5A4F41",
+          "#9EB0BE",
+          "#D7C4A4",
+          "#382E25"
+        ],
+        "motif": "arch"
+      },
+      "collectionIds": [
+        "col-renaissance",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-sunflowers",
+      "slug": "sunflowers",
+      "title": "Sunflowers",
+      "artistId": "artist-van-gogh",
+      "artistName": "Vincent van Gogh",
+      "year": 1888,
+      "yearDisplay": "August 1888",
+      "period": "19th Century",
+      "movement": "Post-Impressionism",
+      "country": "Netherlands",
+      "medium": "Oil on canvas",
+      "dimensions": "92.1 × 73 cm",
+      "location": "National Gallery, London",
+      "description": "A radiant symphony in chrome yellow, ochre, and muted olive, celebrating blossoms at every stage from tight bud to heavy seed head in an earthenware vase.",
+      "historicalBackground": "Created in Arles to decorate the Yellow House guest room ahead of Paul Gauguin’s arrival. Van Gogh explored how nearly monochrome yellows could carry vast tonal nuance.",
+      "interestingFacts": [
+        "Van Gogh painted five large versions featuring sunflowers in a vase during his Arles stay.",
+        "He signed the vase itself rather than the corner of the canvas.",
+        "The blossoms symbolize gratitude and friendship in Dutch visual tradition."
+      ],
+      "quote": "What is done in love is done well.",
+      "imageUrl": null,
+      "visual": {
+        "style": "botanical",
+        "palette": [
+          "#DFBC56",
+          "#B58932",
+          "#E8DEB7",
+          "#5E6846"
+        ],
+        "motif": "floral"
+      },
+      "collectionIds": [
+        "col-post-impressionism",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": true,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-impression-sunrise",
+      "slug": "impression-sunrise",
+      "title": "Impression, Sunrise",
+      "artistId": "artist-monet",
+      "artistName": "Claude Monet",
+      "year": 1872,
+      "yearDisplay": "1872",
+      "period": "19th Century",
+      "movement": "Impressionism",
+      "country": "France",
+      "medium": "Oil on canvas",
+      "dimensions": "48 × 63 cm",
+      "location": "Musée Marmottan Monet, Paris",
+      "description": "A misty dawn over the port of Le Havre, where a glowing vermilion sun mirrors across cool slate-blue harbor ripples sketched in rapid atmospheric strokes.",
+      "historicalBackground": "Exhibited in April 1874 at the independent exhibition held in Nadar’s Paris studio. Critic Louis Leroy playfully borrowed its title to coin the term “Impressionism.”",
+      "interestingFacts": [
+        "Painted from a hotel window overlooking Le Havre harbor in a single morning session.",
+        "In grayscale photography, the orange sun has almost the exact luminance of the mist around it.",
+        "Historians used astronomical tide records to pinpoint its likely creation date to November 1872."
+      ],
+      "quote": "Try to forget what objects you have before you — merely see a little square of blue.",
+      "imageUrl": null,
+      "visual": {
+        "style": "impressionism",
+        "palette": [
+          "#6D8798",
+          "#D97E56",
+          "#C8CFD1",
+          "#3E4C56"
+        ],
+        "motif": "sun"
+      },
+      "collectionIds": [
+        "col-impressionism",
+        "col-landscapes",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": true,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-pearl-earring",
+      "slug": "girl-with-a-pearl-earring",
+      "title": "Girl with a Pearl Earring",
+      "artistId": "artist-vermeer",
+      "artistName": "Johannes Vermeer",
+      "year": 1665,
+      "yearDisplay": "c. 1665",
+      "period": "17th Century",
+      "movement": "Baroque",
+      "country": "Netherlands",
+      "medium": "Oil on canvas",
+      "dimensions": "44.5 × 39 cm",
+      "location": "Mauritshuis, The Hague",
+      "description": "An intimate Dutch tronie capturing a young woman turning over her shoulder wearing an ultramarine turban and a luminous tear-shaped pearl gleaming against shadow.",
+      "historicalBackground": "Not a formal portrait of a specific patron, this tronie exemplifies seventeenth-century Dutch studies of costume, expression, and optical light.",
+      "interestingFacts": [
+        "The iconic pearl is rendered using just two confident translucent strokes of lead white.",
+        "Vermeer mixed costly imported lapis lazuli with lead white for the vibrant headscarf.",
+        "The dark background originally carried a translucent green glaze over deep indigo."
+      ],
+      "quote": "Two strokes of light can conjure a luminous pearl.",
+      "imageUrl": null,
+      "visual": {
+        "style": "baroque",
+        "palette": [
+          "#1F4E7B",
+          "#DFBE5D",
+          "#EDE7DB",
+          "#181816"
+        ],
+        "motif": "figure"
+      },
+      "collectionIds": [
+        "col-portraits",
+        "col-baroque",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-night-watch",
+      "slug": "the-night-watch",
+      "title": "The Night Watch",
+      "artistId": "artist-rembrandt",
+      "artistName": "Rembrandt van Rijn",
+      "year": 1642,
+      "yearDisplay": "1642",
+      "period": "17th Century",
+      "movement": "Baroque",
+      "country": "Netherlands",
+      "medium": "Oil on canvas",
+      "dimensions": "363 × 437 cm",
+      "location": "Rijksmuseum, Amsterdam",
+      "description": "A dramatic civic militia group portrait bursting with motion, shafts of golden light, deep crimson sashes, and Rembrandt’s signature sculptural layering of impasto.",
+      "historicalBackground": "Officially titled Militia Company of District II under the Command of Captain Frans Banninck Cocq, commissioned for Amsterdam’s Kloveniersdoelen banquet hall.",
+      "interestingFacts": [
+        "Centuries of darkened varnish led viewers to mistakenly assume it depicted a night scene.",
+        "In 1715 edges of the canvas were trimmed so it could fit between two doors in Town Hall.",
+        "The radiant young girl in gold carries a white bird as an emblem of the militia guild."
+      ],
+      "quote": "Choose only one master — Nature.",
+      "imageUrl": null,
+      "visual": {
+        "style": "baroque",
+        "palette": [
+          "#2B2118",
+          "#A67A40",
+          "#D9B97E",
+          "#6D2F27"
+        ],
+        "motif": "figure"
+      },
+      "collectionIds": [
+        "col-baroque",
+        "col-portraits",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-birth-of-venus",
+      "slug": "the-birth-of-venus",
+      "title": "The Birth of Venus",
+      "artistId": "artist-botticelli",
+      "artistName": "Sandro Botticelli",
+      "year": 1485,
+      "yearDisplay": "c. 1484–1486",
+      "period": "Renaissance",
+      "movement": "Early Renaissance",
+      "country": "Italy",
+      "medium": "Tempera on canvas",
+      "dimensions": "172.5 × 278.5 cm",
+      "location": "Uffizi Gallery, Florence",
+      "description": "A poetic vision of classical antiquity showing Venus rising upon a fluted scallop shell across pale sea foam as spring winds scatter delicate pink roses.",
+      "historicalBackground": "One of the earliest large-scale non-religious canvases produced in Renaissance Florence, celebrating humanist philosophy and lyrical grace.",
+      "interestingFacts": [
+        "Botticelli applied fine touches of real gold leaf to highlights in hair, leaves, and drapery.",
+        "The sea waves are simplified into delicate stylized V-shaped ripples reminiscent of manuscripts.",
+        "Painted on two joined linen sheets coated with pale alabaster gesso."
+      ],
+      "quote": "Beauty is the quiet harmony of nature and myth.",
+      "imageUrl": null,
+      "visual": {
+        "style": "renaissance",
+        "palette": [
+          "#9EB8B3",
+          "#E4CCB2",
+          "#7E9472",
+          "#C9A48A"
+        ],
+        "motif": "waves"
+      },
+      "collectionIds": [
+        "col-renaissance",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-creation-adam",
+      "slug": "the-creation-of-adam",
+      "title": "The Creation of Adam",
+      "artistId": "artist-michelangelo",
+      "artistName": "Michelangelo Buonarroti",
+      "year": 1512,
+      "yearDisplay": "c. 1511–1512",
+      "period": "Renaissance",
+      "movement": "High Renaissance",
+      "country": "Italy",
+      "medium": "Fresco",
+      "dimensions": "280 × 570 cm",
+      "location": "Sistine Chapel, Vatican City",
+      "description": "A sweeping fresco centering on the quiet electric interval between two outstretched hands, balancing monumental sculptural anatomy with delicate pastel skies.",
+      "historicalBackground": "The fourth panel in the sequence of Genesis scenes painted high across the vaulted ceiling of the Sistine Chapel under Pope Julius II.",
+      "interestingFacts": [
+        "Michelangelo worked in buon fresco, applying pigment directly onto freshly laid wet plaster.",
+        "The central gap between fingertips gives the entire composition its timeless tension.",
+        "He completed the entire ceiling in four years despite considering himself primarily a sculptor."
+      ],
+      "quote": "The greater danger for most of us lies not in setting our aim too high.",
+      "imageUrl": null,
+      "visual": {
+        "style": "renaissance",
+        "palette": [
+          "#C9BBAA",
+          "#8FA2B3",
+          "#8E6856",
+          "#DFD5C5"
+        ],
+        "motif": "arch"
+      },
+      "collectionIds": [
+        "col-renaissance",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-school-athens",
+      "slug": "the-school-of-athens",
+      "title": "The School of Athens",
+      "artistId": "artist-raphael",
+      "artistName": "Raphael",
+      "year": 1511,
+      "yearDisplay": "1509–1511",
+      "period": "Renaissance",
+      "movement": "High Renaissance",
+      "country": "Italy",
+      "medium": "Fresco",
+      "dimensions": "500 × 770 cm",
+      "location": "Apostolic Palace, Vatican City",
+      "description": "Soaring coffered barrel vaults frame the great philosophers of classical antiquity conversing beneath pale azure sky, expressing Renaissance confidence in reason and harmony.",
+      "historicalBackground": "Painted inside the Stanza della Segnatura as part of a four-wall fresco program symbolizing philosophy, theology, poetry, and justice.",
+      "interestingFacts": [
+        "Plato’s likeness is widely believed to pay tribute to Leonardo da Vinci.",
+        "Raphael discreetly included his own self-portrait peering out near the right arch.",
+        "The monumental architecture echoes Donato Bramante’s contemporary design for St. Peter’s."
+      ],
+      "quote": "Measure and light turn thought into architecture.",
+      "imageUrl": null,
+      "visual": {
+        "style": "renaissance",
+        "palette": [
+          "#C8B59B",
+          "#6D92B0",
+          "#965A4C",
+          "#564E46"
+        ],
+        "motif": "arch"
+      },
+      "collectionIds": [
+        "col-renaissance"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-the-kiss",
+      "slug": "the-kiss",
+      "title": "The Kiss",
+      "artistId": "artist-klimt",
+      "artistName": "Gustav Klimt",
+      "year": 1908,
+      "yearDisplay": "1907–1908",
+      "period": "Modern Era",
+      "movement": "Symbolism",
+      "country": "Austria",
+      "medium": "Oil and gold leaf on canvas",
+      "dimensions": "180 × 180 cm",
+      "location": "Österreichische Galerie Belvedere, Vienna",
+      "description": "Two embracing silhouettes dissolve into a luminous mosaic tapestry of rectangles, spirals, meadow blooms, and genuine gold leaf suspended over quiet emerald grass.",
+      "historicalBackground": "Created at the height of Klimt’s Golden Phase, immediately acquired by the Austrian Ministry of Education after its 1908 Kunstschau exhibition in Vienna.",
+      "interestingFacts": [
+        "Klimt used square 180 × 180 cm canvas symmetry to evoke calm timeless stability.",
+        "He combined gold leaf, silver, and platinum flecks with dense floral oils.",
+        "The geometric rectangles contrast subtly with softer concentric ovals symbolizing unity."
+      ],
+      "quote": "Whoever wants to know something about me ought to look carefully at my pictures.",
+      "imageUrl": null,
+      "visual": {
+        "style": "goldleaf",
+        "palette": [
+          "#C49C3D",
+          "#EAD286",
+          "#566448",
+          "#2E261A"
+        ],
+        "motif": "geometric"
+      },
+      "collectionIds": [
+        "col-modern",
+        "col-portraits",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-persistence-memory",
+      "slug": "the-persistence-of-memory",
+      "title": "The Persistence of Memory",
+      "artistId": "artist-dali",
+      "artistName": "Salvador Dalí",
+      "year": 1931,
+      "yearDisplay": "1931",
+      "period": "Modern Era",
+      "movement": "Surrealism",
+      "country": "Spain",
+      "medium": "Oil on canvas",
+      "dimensions": "24 × 33 cm",
+      "location": "Museum of Modern Art, New York",
+      "description": "Soft pocket watches drape languidly across a sunlit Catalan cliffside and dry olive branch, inviting reflection on dreams, memory, and the elasticity of time.",
+      "historicalBackground": "Painted in 1931 when Dalí was twenty-seven, the luminous bay cliffs behind the dreamscape depict Cap de Creus near his birthplace in Catalonia.",
+      "interestingFacts": [
+        "Surprisingly intimate in scale — only slightly larger than a standard sheet of paper.",
+        "Dalí called his meticulous realistic method “hand-painted dream photographs.”",
+        "He humorously claimed the melting watches were inspired by Camembert softening in the sun."
+      ],
+      "quote": "Time is soft in the landscape of dreams.",
+      "imageUrl": null,
+      "visual": {
+        "style": "surrealism",
+        "palette": [
+          "#C8A675",
+          "#7EA2BA",
+          "#3C362E",
+          "#DFC99B"
+        ],
+        "motif": "horizon"
+      },
+      "collectionIds": [
+        "col-surrealism",
+        "col-landscapes",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-two-fridas",
+      "slug": "the-two-fridas",
+      "title": "The Two Fridas",
+      "artistId": "artist-kahlo",
+      "artistName": "Frida Kahlo",
+      "year": 1939,
+      "yearDisplay": "1939",
+      "period": "Modern Era",
+      "movement": "Surrealism",
+      "country": "Mexico",
+      "medium": "Oil on canvas",
+      "dimensions": "173.5 × 173 cm",
+      "location": "Museo de Arte Moderno, Mexico City",
+      "description": "A deeply poetic double self-portrait seating Kahlo’s European lace self beside her traditional Tehuana self beneath a brooding slate-gray storm sky, holding hands.",
+      "historicalBackground": "Painted in 1939 during a period of personal transformation, exploring duality, heritage, vulnerability, and quiet inner solidarity.",
+      "interestingFacts": [
+        "It is the largest painting Frida Kahlo ever created.",
+        "Their joined hands form a balanced visual bridge uniting both cultural identities.",
+        "Botanical lace detailing draws directly from classic nineteenth-century Mexican retablos."
+      ],
+      "quote": "At the end of the day, we can endure much more than we think we can.",
+      "imageUrl": null,
+      "visual": {
+        "style": "botanical",
+        "palette": [
+          "#4A6C59",
+          "#B9544D",
+          "#D9CFC1",
+          "#5D666E"
+        ],
+        "motif": "figure"
+      },
+      "collectionIds": [
+        "col-surrealism",
+        "col-portraits"
+      ],
+      "popular": true,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-guernica-study",
+      "slug": "weeping-woman",
+      "title": "The Weeping Woman",
+      "artistId": "artist-picasso",
+      "artistName": "Pablo Picasso",
+      "year": 1937,
+      "yearDisplay": "1937",
+      "period": "Modern Era",
+      "movement": "Cubism",
+      "country": "Spain",
+      "medium": "Oil on canvas",
+      "dimensions": "60 × 49 cm",
+      "location": "Tate Modern, London",
+      "description": "Fractured angular facets and bold chromatic planes turn portrait geometry into raw empathy, extending the emotional dialogue begun in Picasso’s mural Guernica.",
+      "historicalBackground": "Created in Paris in October 1937 as the culmination of an intensive series depicting Dora Maar, reflecting sorrow and human resilience during the Spanish Civil War.",
+      "interestingFacts": [
+        "Picasso shifted abruptly from austere monochrome greys to luminous yellow, emerald, and blue.",
+        "Both profile and frontal perspectives appear simultaneously across the face.",
+        "The handkerchief acts as a faceted prism gathering tears and light."
+      ],
+      "quote": "Art washes away from the soul the dust of everyday life.",
+      "imageUrl": null,
+      "visual": {
+        "style": "cubism",
+        "palette": [
+          "#3C6382",
+          "#C9A258",
+          "#8F4D42",
+          "#647C5E"
+        ],
+        "motif": "geometric"
+      },
+      "collectionIds": [
+        "col-modern",
+        "col-portraits"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-great-wave",
+      "slug": "the-great-wave-off-kanagawa",
+      "title": "The Great Wave off Kanagawa",
+      "artistId": "artist-hokusai",
+      "artistName": "Katsushika Hokusai",
+      "year": 1831,
+      "yearDisplay": "c. 1831",
+      "period": "19th Century",
+      "movement": "Ukiyo-e",
+      "country": "Japan",
+      "medium": "Polychrome woodblock print",
+      "dimensions": "25.7 × 37.8 cm",
+      "location": "Metropolitan Museum of Art, New York",
+      "description": "A towering crest of Prussian-blue ocean foam arches over fragile wooden fishing boats while distant snow-crowned Mount Fuji rests serenely along the horizon.",
+      "historicalBackground": "Opening plate of Hokusai’s celebrated woodblock series Thirty-Six Views of Mount Fuji, printed when the artist was around seventy years old.",
+      "interestingFacts": [
+        "Hokusai adopted newly imported European Prussian blue ink to achieve lasting depth.",
+        "Mount Fuji deliberately echoes the curving silhouette of a tiny foreground wave.",
+        "The crisp composition inspired Claude Debussy’s orchestral piece La Mer."
+      ],
+      "quote": "The wave rises to frame the stillness of the mountain.",
+      "imageUrl": null,
+      "visual": {
+        "style": "wave",
+        "palette": [
+          "#1E4970",
+          "#81A9BD",
+          "#EFE7D4",
+          "#C4AD88"
+        ],
+        "motif": "waves"
+      },
+      "collectionIds": [
+        "col-landscapes",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-sunday-afternoon",
+      "slug": "la-grande-jatte",
+      "title": "A Sunday Afternoon on the Island of La Grande Jatte",
+      "artistId": "artist-seurat",
+      "artistName": "Georges Seurat",
+      "year": 1886,
+      "yearDisplay": "1884–1886",
+      "period": "19th Century",
+      "movement": "Post-Impressionism",
+      "country": "France",
+      "medium": "Oil on canvas",
+      "dimensions": "207.5 × 308.1 cm",
+      "location": "Art Institute of Chicago",
+      "description": "Strolling Parisians rest beside the Seine under tall arching elms, built meticulously from shimmering juxtaposed dots of optical color that blend inside the viewer’s eye.",
+      "historicalBackground": "Shown at the final Impressionist exhibition in 1886, instantly sparking the Neo-Impressionist movement grounded in color optics and serene classical rhythm.",
+      "interestingFacts": [
+        "Seurat spent two full years completing roughly 3.4 million individual dots.",
+        "He executed over sixty preparatory oil sketches directly on the riverbank.",
+        "The painted border itself shifts complementary hues to intensify the central lawn."
+      ],
+      "quote": "Some say they see poetry in my paintings; I see only harmony of light.",
+      "imageUrl": null,
+      "visual": {
+        "style": "impressionism",
+        "palette": [
+          "#7F9B6E",
+          "#97B4C9",
+          "#E2D29B",
+          "#546652"
+        ],
+        "motif": "horizon"
+      },
+      "collectionIds": [
+        "col-post-impressionism",
+        "col-landscapes"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-mont-sainte-victoire",
+      "slug": "mont-sainte-victoire",
+      "title": "Mont Sainte-Victoire",
+      "artistId": "artist-cezanne",
+      "artistName": "Paul Cézanne",
+      "year": 1904,
+      "yearDisplay": "1902–1904",
+      "period": "19th Century",
+      "movement": "Post-Impressionism",
+      "country": "France",
+      "medium": "Oil on canvas",
+      "dimensions": "73 × 91.9 cm",
+      "location": "Philadelphia Museum of Art",
+      "description": "Angular patches of warm ochre, sage pine, and soft cerulean interlock to construct the beloved Provençal limestone mountain rising cleanly against sunlit sky.",
+      "historicalBackground": "Cézanne painted Mont Sainte-Victoire more than eighty times from the hills outside Aix-en-Provence, simplifying atmospheric perspective into architectural color planes.",
+      "interestingFacts": [
+        "Sky hues subtly echo across the fields below to unify the whole surface.",
+        "Both Pablo Picasso and Henri Matisse called Cézanne “the father of us all.”",
+        "Small patches of raw cream canvas breathe intentionally between brushstrokes."
+      ],
+      "quote": "I want to make of Impressionism something solid and enduring like museum art.",
+      "imageUrl": null,
+      "visual": {
+        "style": "landscape",
+        "palette": [
+          "#7F9FB2",
+          "#C2B180",
+          "#7D966E",
+          "#585148"
+        ],
+        "motif": "horizon"
+      },
+      "collectionIds": [
+        "col-post-impressionism",
+        "col-landscapes"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-wanderer-fog",
+      "slug": "wanderer-above-the-sea-of-fog",
+      "title": "Wanderer above the Sea of Fog",
+      "artistId": "artist-friedrich",
+      "artistName": "Caspar David Friedrich",
+      "year": 1818,
+      "yearDisplay": "c. 1818",
+      "period": "19th Century",
+      "movement": "Romanticism",
+      "country": "Germany",
+      "medium": "Oil on canvas",
+      "dimensions": "94.8 × 74.8 cm",
+      "location": "Kunsthalle Hamburg",
+      "description": "A lone figure seen from behind gazes across jagged sandstone ridges dissolving beneath rolling silver mist, inviting the viewer to share the silent expanse.",
+      "historicalBackground": "Composed in Dresden from field sketches gathered in the Elbe Sandstone Mountains, embodying the Romantic ideal of Rückenfigur contemplation.",
+      "interestingFacts": [
+        "By hiding the traveler’s face, Friedrich invites every visitor to step inside the view.",
+        "The misty ridges combine real peaks from several distinct hikes in Saxony.",
+        "Soft pearl-grey washes create atmospheric stillness across the center."
+      ],
+      "quote": "Close your bodily eye so that you may see your picture first with the spiritual eye.",
+      "imageUrl": null,
+      "visual": {
+        "style": "landscape",
+        "palette": [
+          "#6D7F85",
+          "#CBD3D2",
+          "#3F4742",
+          "#A89F8D"
+        ],
+        "motif": "horizon"
+      },
+      "collectionIds": [
+        "col-landscapes"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-fighting-temeraire",
+      "slug": "the-fighting-temeraire",
+      "title": "The Fighting Temeraire",
+      "artistId": "artist-turner",
+      "artistName": "J. M. W. Turner",
+      "year": 1839,
+      "yearDisplay": "1839",
+      "period": "19th Century",
+      "movement": "Romanticism",
+      "country": "United Kingdom",
+      "medium": "Oil on canvas",
+      "dimensions": "90.7 × 121.6 cm",
+      "location": "National Gallery, London",
+      "description": "A pale golden ghost of a tall warship drifts along the Thames toward twilight, escorted beneath glowing apricot clouds and a silver crescent moon.",
+      "historicalBackground": "Painted as a poignant farewell to the age of sail as steam tugboats ushered historic wooden vessels to their final berth.",
+      "interestingFacts": [
+        "Turner balanced warm sunset embers directly against cool twilight reflections.",
+        "The canvas was famously voted Britain’s favorite painting in a 2005 poll.",
+        "Pure luminous strokes dissolve rigid outlines into atmospheric poetry."
+      ],
+      "quote": "I paint light, not mere masts.",
+      "imageUrl": null,
+      "visual": {
+        "style": "landscape",
+        "palette": [
+          "#DFB468",
+          "#8EA4B2",
+          "#C2744C",
+          "#4E535B"
+        ],
+        "motif": "sun"
+      },
+      "collectionIds": [
+        "col-landscapes"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-ballet-class",
+      "slug": "the-ballet-class",
+      "title": "The Ballet Class",
+      "artistId": "artist-degas",
+      "artistName": "Edgar Degas",
+      "year": 1874,
+      "yearDisplay": "1871–1874",
+      "period": "19th Century",
+      "movement": "Impressionism",
+      "country": "France",
+      "medium": "Oil on canvas",
+      "dimensions": "85 × 75 cm",
+      "location": "Musée d’Orsay, Paris",
+      "description": "Young dancers pause and adjust silk ribbons beneath tall Parisian rehearsal windows while the ballet master keeps gentle time beside a tall mirror.",
+      "historicalBackground": "Degas was drawn less to dazzling stage premieres than to quiet discipline, diagonal floorboards, and subtle posture during daily practice.",
+      "interestingFacts": [
+        "Off-center perspective borrowed directly from Japanese woodblock prints.",
+        "Pastel rose sashes and cool window daylight harmonize the muted room.",
+        "Degas painted more than 1,500 studies exploring dancers in rehearsal."
+      ],
+      "quote": "Nothing in art must seem to be chance, not even movement.",
+      "imageUrl": null,
+      "visual": {
+        "style": "impressionism",
+        "palette": [
+          "#DAC4B4",
+          "#869BA1",
+          "#EFE8DC",
+          "#5C5048"
+        ],
+        "motif": "figure"
+      },
+      "collectionIds": [
+        "col-impressionism"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-bar-folies",
+      "slug": "a-bar-at-the-folies-bergere",
+      "title": "A Bar at the Folies-Bergère",
+      "artistId": "artist-manet",
+      "artistName": "Édouard Manet",
+      "year": 1882,
+      "yearDisplay": "1882",
+      "period": "19th Century",
+      "movement": "Realism",
+      "country": "France",
+      "medium": "Oil on canvas",
+      "dimensions": "96 × 130 cm",
+      "location": "Courtauld Gallery, London",
+      "description": "A composed barmaid gazes quietly outward behind a marble counter glistening with glass decanters, tangerines, and blooms while chandeliers sparkle in the mirror behind her.",
+      "historicalBackground": "Manet’s final major work, exhibited at the Paris Salon of 1882 just a year before his death.",
+      "interestingFacts": [
+        "The mirror reflection intentionally shifts perspective to evoke quiet psychological distance.",
+        "Fruit and crystal on the marble ledge form one of Manet’s finest still lifes.",
+        "The luminous crowd behind her dissolves into painterly gold and indigo flecks."
+      ],
+      "quote": "Sincerity gives to a work of art the quality of permanence.",
+      "imageUrl": null,
+      "visual": {
+        "style": "impressionism",
+        "palette": [
+          "#4A545E",
+          "#D8C7A8",
+          "#A96B52",
+          "#DFD8CC"
+        ],
+        "motif": "still-life"
+      },
+      "collectionIds": [
+        "col-impressionism",
+        "col-portraits"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-moulin-galette",
+      "slug": "bal-du-moulin-de-la-galette",
+      "title": "Dance at Le Moulin de la Galette",
+      "artistId": "artist-renoir",
+      "artistName": "Pierre-Auguste Renoir",
+      "year": 1876,
+      "yearDisplay": "1876",
+      "period": "19th Century",
+      "movement": "Impressionism",
+      "country": "France",
+      "medium": "Oil on canvas",
+      "dimensions": "131 × 175 cm",
+      "location": "Musée d’Orsay, Paris",
+      "description": "Dappled golden afternoon sunlight dances across straw hats, velvet ribbons, and smiling friends beneath chestnut trees in Montmartre.",
+      "historicalBackground": "Painted directly inside the lively hilltop garden pavilion in Montmartre where Renoir’s friends posed among local Sunday visitors.",
+      "interestingFacts": [
+        "Renoir deliberately omitted pure black, rendering shadows in rich violet-blue.",
+        "It stands among the quintessential celebrations of joyful Parisian Impressionism.",
+        "Soft feathery brushstrokes unite light patches across faces, sleeves, and gravel."
+      ],
+      "quote": "There are enough unpleasant things in the world without creating more.",
+      "imageUrl": null,
+      "visual": {
+        "style": "impressionism",
+        "palette": [
+          "#D6A98F",
+          "#6F88A8",
+          "#CAD39D",
+          "#4A433D"
+        ],
+        "motif": "floral"
+      },
+      "collectionIds": [
+        "col-impressionism"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-dance-matisse",
+      "slug": "the-red-studio",
+      "title": "The Red Studio",
+      "artistId": "artist-matisse",
+      "artistName": "Henri Matisse",
+      "year": 1911,
+      "yearDisplay": "1911",
+      "period": "Modern Era",
+      "movement": "Fauvism",
+      "country": "France",
+      "medium": "Oil on canvas",
+      "dimensions": "181 × 219.1 cm",
+      "location": "Museum of Modern Art, New York",
+      "description": "A daring Venetian-red monochrome interior floats Matisse’s own framed paintings, ceramics, and studio chair across seamless architectural stillness.",
+      "historicalBackground": "Created at Issy-les-Moulineaux outside Paris, transforming perspective by painting floor and walls in a unified warm Venetian earth wash.",
+      "interestingFacts": [
+        "Matisse originally painted the room blue-grey before boldly washing it over in Venetian red.",
+        "Every tiny framed painting inside the canvas represents a real work by Matisse.",
+        "Fine unpainted lines trace the furniture edges like luminous gold chalk."
+      ],
+      "quote": "Exactitude is not truth.",
+      "imageUrl": null,
+      "visual": {
+        "style": "modern",
+        "palette": [
+          "#A64C3F",
+          "#DFC69B",
+          "#6A8B73",
+          "#2E2522"
+        ],
+        "motif": "still-life"
+      },
+      "collectionIds": [
+        "col-modern"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-white-iris",
+      "slug": "jimson-weed-white-flower",
+      "title": "Jimson Weed / White Flower No. 1",
+      "artistId": "artist-okeeffe",
+      "artistName": "Georgia O’Keeffe",
+      "year": 1932,
+      "yearDisplay": "1932",
+      "period": "Modern Era",
+      "movement": "Modernism",
+      "country": "United States",
+      "medium": "Oil on canvas",
+      "dimensions": "121.9 × 101.6 cm",
+      "location": "Crystal Bridges Museum, Arkansas",
+      "description": "Silky unfurling ivory petals fill the entire field with serene monumental scale, balancing pale morning mist tones against deep sage botanical leaves.",
+      "historicalBackground": "Painted in New Mexico where desert flora flourished beside O’Keeffe’s courtyard wall, inspiring close-up studies celebrating stillness and scale.",
+      "interestingFacts": [
+        "O’Keeffe magnified blossoms so hurried city viewers would stop and truly see them.",
+        "Smooth feathered edges lend the petals an almost marble-like calm.",
+        "The composition balances pure radial symmetry with organic folded shadows."
+      ],
+      "quote": "Nobody sees a flower really; it is so small. We haven’t time.",
+      "imageUrl": null,
+      "visual": {
+        "style": "botanical",
+        "palette": [
+          "#E8E3DA",
+          "#B8C4B4",
+          "#869A82",
+          "#C9B2A8"
+        ],
+        "motif": "floral"
+      },
+      "collectionIds": [
+        "col-modern"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-son-of-man",
+      "slug": "the-son-of-man",
+      "title": "The Son of Man",
+      "artistId": "artist-magritte",
+      "artistName": "René Magritte",
+      "year": 1964,
+      "yearDisplay": "1964",
+      "period": "Modern Era",
+      "movement": "Surrealism",
+      "country": "Belgium",
+      "medium": "Oil on canvas",
+      "dimensions": "116 × 89 cm",
+      "location": "Private Collection",
+      "description": "A composed figure in overcoat and bowler hat stands before a low stone seawall and quiet overcast sky, his face playfully veiled behind a hovering crisp green apple.",
+      "historicalBackground": "Originally commissioned as a self-portrait, Magritte transformed the assignment into an enduring philosophical meditation on curiosity and the unseen.",
+      "interestingFacts": [
+        "Just a glimpse of the left eye peeks past the floating apple edge.",
+        "Muted slate sea and pale cloud tones echo classic Belgian coastal skies.",
+        "Magritte’s bowler hat motif recurs in over fifty of his finest compositions."
+      ],
+      "quote": "There is an interest in that which is hidden and which the visible does not show us.",
+      "imageUrl": null,
+      "visual": {
+        "style": "surrealism",
+        "palette": [
+          "#8EA8BD",
+          "#DFE4E8",
+          "#5E884E",
+          "#2F3336"
+        ],
+        "motif": "figure"
+      },
+      "collectionIds": [
+        "col-surrealism",
+        "col-portraits"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-scream",
+      "slug": "the-scream",
+      "title": "The Scream",
+      "artistId": "artist-munch",
+      "artistName": "Edvard Munch",
+      "year": 1893,
+      "yearDisplay": "1893",
+      "period": "Modern Era",
+      "movement": "Expressionism",
+      "country": "Norway",
+      "medium": "Oil, tempera, and pastel on cardboard",
+      "dimensions": "91 × 73.5 cm",
+      "location": "National Museum, Oslo",
+      "description": "Ribbons of amber, coral, and deep fjord indigo sweep dramatically across the horizon above a steep wooden pier, conveying intense lyrical resonance.",
+      "historicalBackground": "Inspired by a twilight walk overlooking the Oslo Fjord when volcanic dust painted the northern sky in extraordinary swirling bands of crimson and gold.",
+      "interestingFacts": [
+        "Munch created four distinct versions across oil, tempera, and pastel.",
+        "The swirling fjord backdrop depicts the real Ekeberg hill overlooking Oslo.",
+        "Warm sky bands contrast sharply against cool deep Prussian water."
+      ],
+      "quote": "From my rotting body, flowers shall grow and I am in them.",
+      "imageUrl": null,
+      "visual": {
+        "style": "nocturne",
+        "palette": [
+          "#C96C42",
+          "#3A4F6B",
+          "#E5B85A",
+          "#262C36"
+        ],
+        "motif": "waves"
+      },
+      "collectionIds": [
+        "col-modern",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-composition-viii",
+      "slug": "composition-viii",
+      "title": "Composition VIII",
+      "artistId": "artist-kandinsky",
+      "artistName": "Wassily Kandinsky",
+      "year": 1923,
+      "yearDisplay": "1923",
+      "period": "Modern Era",
+      "movement": "Abstract Art",
+      "country": "Russia",
+      "medium": "Oil on canvas",
+      "dimensions": "140 × 201 cm",
+      "location": "Solomon R. Guggenheim Museum, New York",
+      "description": "Crisp intersecting diagonals, floating concentric spheres, and delicate checkerboard motifs orchestrate pure visual music across a pale parchment field.",
+      "historicalBackground": "Painted during Kandinsky’s teaching years at the Bauhaus in Weimar, marking a transition from free lyrical curves toward balanced geometric precision.",
+      "interestingFacts": [
+        "Kandinsky regarded the prominent top-left black circle as a resonant bass drum note.",
+        "The painter possessed synesthesia, perceiving musical tones when observing pigments.",
+        "The airy cream ground makes colorful geometric lines appear suspended in space."
+      ],
+      "quote": "The circle is the synthesis of the greatest oppositions.",
+      "imageUrl": null,
+      "visual": {
+        "style": "abstract",
+        "palette": [
+          "#EFEAE0",
+          "#3F698F",
+          "#D4A847",
+          "#B35D4B"
+        ],
+        "motif": "geometric"
+      },
+      "collectionIds": [
+        "col-modern"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-las-meninas",
+      "slug": "las-meninas",
+      "title": "Las Meninas",
+      "artistId": "artist-velazquez",
+      "artistName": "Diego Velázquez",
+      "year": 1656,
+      "yearDisplay": "1656",
+      "period": "17th Century",
+      "movement": "Baroque",
+      "country": "Spain",
+      "medium": "Oil on canvas",
+      "dimensions": "318 × 276 cm",
+      "location": "Museo del Prado, Madrid",
+      "description": "A breathtaking layered royal studio scene placing Infanta Margaret Theresa, attendants, a quiet mastiff, and Velázquez himself amid glowing shafts of Madrid light.",
+      "historicalBackground": "Painted inside the Royal Alcázar of Madrid, celebrating both royal presence and the intellectual nobility of painting as a fine art.",
+      "interestingFacts": [
+        "Velázquez stands beside a colossal canvas turned away from our view.",
+        "The distant sunlit doorway frames the chamber’s exact perspective center.",
+        "Even at close range, silk sparkles resolve into remarkably loose daring strokes."
+      ],
+      "quote": "I paint the air itself between the viewer and the canvas.",
+      "imageUrl": null,
+      "visual": {
+        "style": "baroque",
+        "palette": [
+          "#3C332B",
+          "#A38B70",
+          "#CEC1AC",
+          "#221C16"
+        ],
+        "motif": "arch"
+      },
+      "collectionIds": [
+        "col-baroque",
+        "col-portraits",
+        "col-masterpieces"
+      ],
+      "popular": true,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-calling-matthew",
+      "slug": "the-calling-of-saint-matthew",
+      "title": "The Calling of Saint Matthew",
+      "artistId": "artist-caravaggio",
+      "artistName": "Caravaggio",
+      "year": 1600,
+      "yearDisplay": "1599–1600",
+      "period": "17th Century",
+      "movement": "Baroque",
+      "country": "Italy",
+      "medium": "Oil on canvas",
+      "dimensions": "322 × 340 cm",
+      "location": "San Luigi dei Francesi, Rome",
+      "description": "A sharp golden shaft of high window light slices obliquely across a shadowy Roman room, illuminating surprised faces, velvet doublets, and outstretched hands.",
+      "historicalBackground": "Caravaggio’s first major public commission in Rome, catapulting his dramatic naturalism to immediate international renown.",
+      "interestingFacts": [
+        "The light enters from the exact angle of the real chapel window above the canvas.",
+        "The subjects wear contemporary late-sixteenth-century Roman attire.",
+        "Scholars still affectionately debate which seated figure is pointing at himself."
+      ],
+      "quote": "Shadow gives voice to every silver beam.",
+      "imageUrl": null,
+      "visual": {
+        "style": "baroque",
+        "palette": [
+          "#1B1410",
+          "#8F5838",
+          "#D7B97E",
+          "#3A2C22"
+        ],
+        "motif": "arch"
+      },
+      "collectionIds": [
+        "col-baroque"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-self-portrait-lute",
+      "slug": "self-portrait-as-the-allegory-of-painting",
+      "title": "Self-Portrait as the Allegory of Painting",
+      "artistId": "artist-gentileschi",
+      "artistName": "Artemisia Gentileschi",
+      "year": 1639,
+      "yearDisplay": "c. 1638–1639",
+      "period": "17th Century",
+      "movement": "Baroque",
+      "country": "Italy",
+      "medium": "Oil on canvas",
+      "dimensions": "98.6 × 75.2 cm",
+      "location": "Royal Collection, Windsor",
+      "description": "Seen in dynamic diagonal motion with raised brush and poised palette, Gentileschi unites self-portraiture with the classical personification of Painting itself.",
+      "historicalBackground": "Created during her residency in London at the invitation of King Charles I, pairing confident brushwork with rich sage-gold silk sheen.",
+      "interestingFacts": [
+        "Only a female painter could combine self-portrait and the female allegory La Pittura in one image.",
+        "Her dark curls and pendant mask directly reflect Cesare Ripa’s famous Iconologia.",
+        "Rich shimmering satin folds reflect the subtle tonal poise of Baroque masters."
+      ],
+      "quote": "A brush held steadily speaks louder than silence.",
+      "imageUrl": null,
+      "visual": {
+        "style": "baroque",
+        "palette": [
+          "#2F2821",
+          "#5D6E52",
+          "#CCA663",
+          "#8E493C"
+        ],
+        "motif": "figure"
+      },
+      "collectionIds": [
+        "col-baroque",
+        "col-portraits"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-the-cradle",
+      "slug": "the-cradle",
+      "title": "The Cradle",
+      "artistId": "artist-morisot",
+      "artistName": "Berthe Morisot",
+      "year": 1872,
+      "yearDisplay": "1872",
+      "period": "19th Century",
+      "movement": "Impressionism",
+      "country": "France",
+      "medium": "Oil on canvas",
+      "dimensions": "56 × 46 cm",
+      "location": "Musée d’Orsay, Paris",
+      "description": "A quiet mother watches over her sleeping infant veiled behind gauzy ivory muslin drapery, joined visually by a delicate curving diagonal line of tender care.",
+      "historicalBackground": "Shown at the very first Impressionist exhibition of 1874, admired immediately by critics for its luminous delicacy and emotional restraint.",
+      "interestingFacts": [
+        "The sitter is Morisot’s sister Edma with her newborn daughter Blanche.",
+        "A single delicate blush-rose ribbon anchors the airy cream-and-silver composition.",
+        "Acquired directly by the Louvre in 1930, cementing Morisot’s museum legacy."
+      ],
+      "quote": "Light reveals tenderness in the quietest hours.",
+      "imageUrl": null,
+      "visual": {
+        "style": "watergarden",
+        "palette": [
+          "#E2E2DA",
+          "#9CB0A8",
+          "#D8BEB7",
+          "#5D6864"
+        ],
+        "motif": "figure"
+      },
+      "collectionIds": [
+        "col-impressionism",
+        "col-portraits"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-carnation-lily",
+      "slug": "carnation-lily-lily-rose",
+      "title": "Carnation, Lily, Lily, Rose",
+      "artistId": "artist-sargent",
+      "artistName": "John Singer Sargent",
+      "year": 1886,
+      "yearDisplay": "1885–1886",
+      "period": "19th Century",
+      "movement": "Realism",
+      "country": "United States",
+      "medium": "Oil on canvas",
+      "dimensions": "174 × 153.7 cm",
+      "location": "Tate Britain, London",
+      "description": "Two young girls in crisp white dresses kindle warm glowing paper lanterns nestled amidst twilight garden lilies, pale roses, and sage meadow grass.",
+      "historicalBackground": "Painted strictly during the fleeting fifteen minutes of dusk over two consecutive English summers in the Cotswolds village of Broadway.",
+      "interestingFacts": [
+        "The contrast between cool fading twilight blue and glowing amber lanterns gives it timeless magic.",
+        "Sargent kept easels ready in the garden every evening to race the sunset.",
+        "The title quotes a popular nineteenth-century garden song."
+      ],
+      "quote": "Twilight holds two lights at once: cool sky and warm lantern.",
+      "imageUrl": null,
+      "visual": {
+        "style": "impressionism",
+        "palette": [
+          "#859C8C",
+          "#DFB66A",
+          "#ECE7DD",
+          "#C48E82"
+        ],
+        "motif": "floral"
+      },
+      "collectionIds": [
+        "col-impressionism",
+        "col-landscapes"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-nighthawks",
+      "slug": "nighthawks",
+      "title": "Nighthawks",
+      "artistId": "artist-hopper",
+      "artistName": "Edward Hopper",
+      "year": 1942,
+      "yearDisplay": "1942",
+      "period": "Modern Era",
+      "movement": "Realism",
+      "country": "United States",
+      "medium": "Oil on canvas",
+      "dimensions": "84.1 × 152.4 cm",
+      "location": "Art Institute of Chicago",
+      "description": "A luminous curved corner diner radiates warm pale-yellow fluorescent light across deserted deep-teal city sidewalks after midnight.",
+      "historicalBackground": "Inspired by a diner along Greenwich Avenue in New York, pairing stark geometric planes with quiet cinematic stillness.",
+      "interestingFacts": [
+        "The glass storefront shows no visible door leading outside, intensifying calm isolation.",
+        "Hopper’s wife Jo kept meticulous sketchbooks naming every character in the scene.",
+        "The warm interior glow complements the cool slate-green night tones."
+      ],
+      "quote": "Great art is the outward expression of an inner life in the artist.",
+      "imageUrl": null,
+      "visual": {
+        "style": "modern",
+        "palette": [
+          "#2F4A4E",
+          "#E3C884",
+          "#8B5E42",
+          "#1C282B"
+        ],
+        "motif": "arch"
+      },
+      "collectionIds": [
+        "col-modern"
+      ],
+      "popular": true,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-vitruvian-study",
+      "slug": "virgin-of-the-rocks",
+      "title": "Virgin of the Rocks",
+      "artistId": "artist-leonardo",
+      "artistName": "Leonardo da Vinci",
+      "year": 1486,
+      "yearDisplay": "1483–1486",
+      "period": "Renaissance",
+      "movement": "High Renaissance",
+      "country": "Italy",
+      "medium": "Oil on panel",
+      "dimensions": "199 × 122 cm",
+      "location": "Musée du Louvre, Paris",
+      "description": "Botanically precise wildflowers and mossy limestone caverns frame serene softly lit figures arranged in a classical Renaissance pyramid.",
+      "historicalBackground": "Commissioned by the Confraternity of the Immaculate Conception in Milan, showcasing Leonardo’s geological and botanical notebooks translated directly into oil glazes.",
+      "interestingFacts": [
+        "Every iris, columbine, and fern in the foreground is rendered with scientific fidelity.",
+        "Leonardo used overlapping mist-filled grotto arches to invent unprecedented depth.",
+        "A second celebrated version hangs today in London’s National Gallery."
+      ],
+      "quote": "Nature is the source of all true knowledge.",
+      "imageUrl": null,
+      "visual": {
+        "style": "renaissance",
+        "palette": [
+          "#2E3B33",
+          "#6A7B6D",
+          "#C5B18C",
+          "#1A1C19"
+        ],
+        "motif": "arch"
+      },
+      "collectionIds": [
+        "col-renaissance"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-bedroom-arles",
+      "slug": "bedroom-in-arles",
+      "title": "Bedroom in Arles",
+      "artistId": "artist-van-gogh",
+      "artistName": "Vincent van Gogh",
+      "year": 1888,
+      "yearDisplay": "October 1888",
+      "period": "19th Century",
+      "movement": "Post-Impressionism",
+      "country": "Netherlands",
+      "medium": "Oil on canvas",
+      "dimensions": "72 × 90 cm",
+      "location": "Van Gogh Museum, Amsterdam",
+      "description": "Van Gogh’s tranquil sunlit bedroom rendered in lilac-blue walls, pale butter oak furniture, and warm terracotta tiles meant to convey absolute rest.",
+      "historicalBackground": "Painted inside the Yellow House in Arles with deliberately flattened Japanese-inspired outlines and gentle complementary tones.",
+      "interestingFacts": [
+        "The walls appear bright blue today, though pigment analysis shows they were originally soft lavender.",
+        "Van Gogh painted three nearly identical versions for family and keepsakes.",
+        "Two tiny portraits hanging above the bed represent close friends of the painter."
+      ],
+      "quote": "Color here is to do everything, giving by its simplification a grander style to things.",
+      "imageUrl": null,
+      "visual": {
+        "style": "impressionism",
+        "palette": [
+          "#7E9BC2",
+          "#DEC069",
+          "#A86248",
+          "#5E7C64"
+        ],
+        "motif": "arch"
+      },
+      "collectionIds": [
+        "col-post-impressionism"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-bridge-giverny",
+      "slug": "the-japanese-footbridge",
+      "title": "The Japanese Footbridge",
+      "artistId": "artist-monet",
+      "artistName": "Claude Monet",
+      "year": 1899,
+      "yearDisplay": "1899",
+      "period": "19th Century",
+      "movement": "Impressionism",
+      "country": "France",
+      "medium": "Oil on canvas",
+      "dimensions": "81.3 × 101.6 cm",
+      "location": "Metropolitan Museum of Art, New York",
+      "description": "An arched sage-green timber footbridge spans calm water lilies framed beneath luminous curtains of weeping willow fronds in high summer.",
+      "historicalBackground": "Modeled directly after Japanese ukiyo-e bridge prints Monet collected throughout his life at Giverny.",
+      "interestingFacts": [
+        "Monet painted this beloved wooden bridge eighteen times in 1899 alone.",
+        "The bridge still stands across the lily pond at Giverny today.",
+        "Dense layered greens shift smoothly from sunlit chartreuse to deep emerald shade."
+      ],
+      "quote": "My finest masterpiece is my garden.",
+      "imageUrl": null,
+      "visual": {
+        "style": "watergarden",
+        "palette": [
+          "#6D8C70",
+          "#A4BC9D",
+          "#E2C9CF",
+          "#425948"
+        ],
+        "motif": "arch"
+      },
+      "collectionIds": [
+        "col-impressionism",
+        "col-landscapes"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-primavera",
+      "slug": "primavera",
+      "title": "Primavera",
+      "artistId": "artist-botticelli",
+      "artistName": "Sandro Botticelli",
+      "year": 1482,
+      "yearDisplay": "c. 1477–1482",
+      "period": "Renaissance",
+      "movement": "Early Renaissance",
+      "country": "Italy",
+      "medium": "Tempera on panel",
+      "dimensions": "202 × 314 cm",
+      "location": "Uffizi Gallery, Florence",
+      "description": "A serene orange grove carpeted with hundreds of individually recognizable Tuscan wildflowers hosts graceful classical figures ushering in eternal spring.",
+      "historicalBackground": "Commissioned for the Medici family townhouse in Florence, celebrated equally by art historians and botanists alike.",
+      "interestingFacts": [
+        "Botanists have identified over 190 real blooming Tuscan plant species in the grass.",
+        "Delicate transparent white gowns highlight Botticelli’s poetic command of flowing line.",
+        "Bright citrus blossoms balance the deep forest-green laurel canopy."
+      ],
+      "quote": "Spring breathes softly through every petal and fold.",
+      "imageUrl": null,
+      "visual": {
+        "style": "botanical",
+        "palette": [
+          "#394D3A",
+          "#DFD3B9",
+          "#C88D56",
+          "#7F9675"
+        ],
+        "motif": "floral"
+      },
+      "collectionIds": [
+        "col-renaissance"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "art-astronomer",
+      "slug": "the-astronomer",
+      "title": "The Astronomer",
+      "artistId": "artist-vermeer",
+      "artistName": "Johannes Vermeer",
+      "year": 1668,
+      "yearDisplay": "c. 1668",
+      "period": "17th Century",
+      "movement": "Baroque",
+      "country": "Netherlands",
+      "medium": "Oil on canvas",
+      "dimensions": "51 × 45 cm",
+      "location": "Musée du Louvre, Paris",
+      "description": "Cool morning window light glides across a scholar’s silk robe, velvet table rug, and celestial globe, capturing quiet Enlightenment curiosity.",
+      "historicalBackground": "A companion painting to Vermeer’s The Geographer, believed to depict scientist Antonie van Leeuwenhoek or a fellow Delft scholar.",
+      "interestingFacts": [
+        "The depicted celestial globe accurately matches a 1600 edition crafted by Jodocus Hondius.",
+        "Soft dust-filled daylight enters from a leaded stained-glass pane.",
+        "Every wooden edge and brass arc radiates quiet precision."
+      ],
+      "quote": "To study the heavens is to listen to stillness.",
+      "imageUrl": null,
+      "visual": {
+        "style": "baroque",
+        "palette": [
+          "#3A5168",
+          "#C6A364",
+          "#DED6C4",
+          "#262420"
+        ],
+        "motif": "sun"
+      },
+      "collectionIds": [
+        "col-baroque"
+      ],
+      "popular": false,
+      "isLatest": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    }
+  ],
+  "collections": [
+    {
+      "id": "col-masterpieces",
+      "slug": "famous-masterpieces",
+      "title": "Famous Masterpieces",
+      "subtitle": "Iconic works spanning six centuries",
+      "description": "Our anchor exhibition gathering the museum’s most celebrated canvases — from Renaissance panels to luminous Impressionist gardens and nocturnal skies.",
+      "curatorialNote": "Selected to trace how light, proportion, and human empathy evolved across Europe, Asia, and the Americas.",
+      "coverImageUrl": "/src/assets/images/artwork_starry_night_1797934717153.jpg",
+      "visual": {
+        "style": "nocturne",
+        "palette": [
+          "#1D3E78",
+          "#3F6EA8",
+          "#DFC05B",
+          "#1C2434"
+        ],
+        "motif": "spiral"
+      },
+      "artworkIds": [
+        "art-starry-night",
+        "art-water-lilies",
+        "art-mona-lisa",
+        "art-sunlight-blue-room",
+        "art-lady-ermine",
+        "art-sunflowers",
+        "art-pearl-earring",
+        "art-the-kiss",
+        "art-great-wave",
+        "art-las-meninas"
+      ],
+      "featured": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "col-renaissance",
+      "slug": "renaissance-art",
+      "title": "Renaissance Art",
+      "subtitle": "Harmony, perspective, and humanism",
+      "description": "Explore Italian workshops where Leonardo da Vinci, Michelangelo, Raphael, and Botticelli mastered geometry, sfumato, and anatomical truth.",
+      "curatorialNote": "Presented alongside botanical and architectural drawings illuminating the rebirth of classical proportion.",
+      "coverImageUrl": "/src/assets/images/artwork_renaissance_portrait_1797934718690.jpg",
+      "visual": {
+        "style": "renaissance",
+        "palette": [
+          "#394235",
+          "#8C7452",
+          "#C9B38C",
+          "#1D1A16"
+        ],
+        "motif": "arch"
+      },
+      "artworkIds": [
+        "art-mona-lisa",
+        "art-lady-ermine",
+        "art-last-supper",
+        "art-birth-of-venus",
+        "art-creation-adam",
+        "art-school-athens",
+        "art-vitruvian-study",
+        "art-primavera"
+      ],
+      "featured": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "col-impressionism",
+      "slug": "impressionism",
+      "title": "Impressionism",
+      "subtitle": "Capturing fleeting daylight and atmosphere",
+      "description": "Step into sunlit gardens, coastal harbors, and serene rooms painted by Claude Monet, Anna Ancher, Edgar Degas, Renoir, and Berthe Morisot.",
+      "curatorialNote": "Uniting French plein air innovators with northern European masters of quiet interior light.",
+      "coverImageUrl": "/src/assets/images/artwork_water_lilies_1797934717148.jpg",
+      "visual": {
+        "style": "watergarden",
+        "palette": [
+          "#7E9B89",
+          "#B9C8BE",
+          "#E7CBD1",
+          "#4C6458"
+        ],
+        "motif": "floral"
+      },
+      "artworkIds": [
+        "art-water-lilies",
+        "art-sunlight-blue-room",
+        "art-impression-sunrise",
+        "art-ballet-class",
+        "art-bar-folies",
+        "art-moulin-galette",
+        "art-the-cradle",
+        "art-carnation-lily",
+        "art-bridge-giverny"
+      ],
+      "featured": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "col-post-impressionism",
+      "slug": "post-impressionism",
+      "title": "Post-Impressionism",
+      "subtitle": "Color, emotion, and structured form",
+      "description": "Following the first wave of Impressionism, Van Gogh, Cézanne, and Seurat forged deeply expressive paths through impasto, planes, and optical dots.",
+      "curatorialNote": "Highlights the vital bridge between nineteenth-century observation and modern abstraction.",
+      "coverImageUrl": null,
+      "visual": {
+        "style": "botanical",
+        "palette": [
+          "#DFBC56",
+          "#7F9FB2",
+          "#7F9B6E",
+          "#5E6846"
+        ],
+        "motif": "spiral"
+      },
+      "artworkIds": [
+        "art-starry-night",
+        "art-sunflowers",
+        "art-sunday-afternoon",
+        "art-mont-sainte-victoire",
+        "art-bedroom-arles"
+      ],
+      "featured": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "col-surrealism",
+      "slug": "surrealism",
+      "title": "Surrealism",
+      "subtitle": "Dreams, memory, and poetic juxtapositions",
+      "description": "Wander uncanny horizons and intimate symbolic visions painted by Salvador Dalí, Frida Kahlo, and René Magritte.",
+      "curatorialNote": "Balances dream-state mystery with crystalline realist technique.",
+      "coverImageUrl": null,
+      "visual": {
+        "style": "surrealism",
+        "palette": [
+          "#C8A675",
+          "#7EA2BA",
+          "#5E884E",
+          "#3C362E"
+        ],
+        "motif": "horizon"
+      },
+      "artworkIds": [
+        "art-persistence-memory",
+        "art-two-fridas",
+        "art-son-of-man"
+      ],
+      "featured": false,
+      "sortOrder": 5
+    },
+    {
+      "id": "col-baroque",
+      "slug": "baroque-golden-age",
+      "title": "Baroque & Golden Age",
+      "subtitle": "Chiaroscuro drama and jewel-like quietude",
+      "description": "Experience luminous Dutch interiors by Vermeer beside the theatrical beams of Caravaggio, Rembrandt, Velázquez, and Artemisia Gentileschi.",
+      "curatorialNote": "Compares intimate northern side-light with monumental Mediterranean drama.",
+      "coverImageUrl": null,
+      "visual": {
+        "style": "baroque",
+        "palette": [
+          "#254E7A",
+          "#A67A40",
+          "#DED6C4",
+          "#1F1814"
+        ],
+        "motif": "figure"
+      },
+      "artworkIds": [
+        "art-pearl-earring",
+        "art-night-watch",
+        "art-las-meninas",
+        "art-calling-matthew",
+        "art-self-portrait-lute",
+        "art-astronomer"
+      ],
+      "featured": false,
+      "sortOrder": 6
+    },
+    {
+      "id": "col-modern",
+      "slug": "modern-art",
+      "title": "Modern Art",
+      "subtitle": "New frontiers in form, rhythm, and stillness",
+      "description": "Discover Cubism, Fauvism, Expressionism, Symbolism, and early Abstraction through Picasso, Klimt, Matisse, O’Keeffe, Kandinsky, Munch, and Hopper.",
+      "curatorialNote": "Follows twentieth-century pioneers who freed color and geometry from strict imitation.",
+      "coverImageUrl": null,
+      "visual": {
+        "style": "modern",
+        "palette": [
+          "#A64C3F",
+          "#C49C3D",
+          "#4A696E",
+          "#E8E2D4"
+        ],
+        "motif": "geometric"
+      },
+      "artworkIds": [
+        "art-the-kiss",
+        "art-guernica-study",
+        "art-dance-matisse",
+        "art-white-iris",
+        "art-scream",
+        "art-composition-viii",
+        "art-nighthawks"
+      ],
+      "featured": false,
+      "sortOrder": 7
+    },
+    {
+      "id": "col-portraits",
+      "slug": "portraits",
+      "title": "Portraits",
+      "subtitle": "Human presence across four hundred years",
+      "description": "From Leonardo’s enigmatic sfumato gaze to Vermeer’s pearl shimmer and Frida Kahlo’s unflinching duality.",
+      "curatorialNote": "An intimate room dedicated to psychology, costume, and luminous expression.",
+      "coverImageUrl": "/src/assets/images/artist_leonardo_portrait_1797934718143.jpg",
+      "visual": {
+        "style": "renaissance",
+        "palette": [
+          "#283124",
+          "#B69D72",
+          "#6E5A3F",
+          "#171512"
+        ],
+        "motif": "figure"
+      },
+      "artworkIds": [
+        "art-mona-lisa",
+        "art-lady-ermine",
+        "art-pearl-earring",
+        "art-night-watch",
+        "art-the-kiss",
+        "art-two-fridas",
+        "art-guernica-study",
+        "art-las-meninas",
+        "art-the-cradle",
+        "art-son-of-man"
+      ],
+      "featured": false,
+      "sortOrder": 8
+    },
+    {
+      "id": "col-landscapes",
+      "slug": "landscapes",
+      "title": "Landscapes",
+      "subtitle": "Sky, sea, mountain, and contemplative horizon",
+      "description": "Journey from misty German alpine summits and Japanese waves to glowing Thames sunsets and Monet’s tranquil garden waters.",
+      "curatorialNote": "Designed as a calm visual promenade through weather, season, and distance.",
+      "coverImageUrl": "/src/assets/images/hero_sunlit_window_1797934717133.jpg",
+      "visual": {
+        "style": "landscape",
+        "palette": [
+          "#7E9B89",
+          "#7F9FB2",
+          "#DFB468",
+          "#CBD3D2"
+        ],
+        "motif": "horizon"
+      },
+      "artworkIds": [
+        "art-starry-night",
+        "art-water-lilies",
+        "art-impression-sunrise",
+        "art-great-wave",
+        "art-sunday-afternoon",
+        "art-mont-sainte-victoire",
+        "art-wanderer-fog",
+        "art-fighting-temeraire",
+        "art-bridge-giverny",
+        "art-carnation-lily"
+      ],
+      "featured": false,
+      "sortOrder": 9
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "title": "The Starry Night — Archival Giclée Print",
+      "artistName": "Vincent van Gogh",
+      "category": "Art Prints",
+      "price": 85,
+      "description": "Museum-grade archival pigment print on 310gsm cotton rag matte paper, capturing every cerulean swirl and golden impasto edge.",
+      "dimensions": "50 × 60 cm",
+      "material": "310gsm Hahnemühle Cotton Rag",
+      "stock": 28,
+      "imageUrl": "/src/assets/images/artwork_starry_night_1797934717153.jpg",
+      "visual": {
+        "style": "nocturne",
+        "palette": [
+          "#1D3E78",
+          "#3F6EA8",
+          "#DFC05B",
+          "#1C2434"
+        ],
+        "motif": "spiral"
+      },
+      "featured": true,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-2",
+      "title": "Water Lilies — Framed Exhibition Print",
+      "artistName": "Claude Monet",
+      "category": "Art Prints",
+      "price": 120,
+      "description": "Soft sage and blush fine-art reproduction mounted in archival ivory conservation board inside a natural oak gallery frame.",
+      "dimensions": "60 × 75 cm",
+      "material": "Cotton Rag · Pale Oak Frame",
+      "stock": 19,
+      "imageUrl": "/src/assets/images/artwork_water_lilies_1797934717148.jpg",
+      "visual": {
+        "style": "watergarden",
+        "palette": [
+          "#7E9B89",
+          "#B9C8BE",
+          "#E7CBD1",
+          "#4C6458"
+        ],
+        "motif": "floral"
+      },
+      "featured": true,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-3",
+      "title": "Sunlight in the Blue Room — Museum Poster",
+      "artistName": "Anna Ancher",
+      "category": "Posters",
+      "price": 42,
+      "description": "Official exhibition poster printed on warm uncoated archival stock celebrating northern light and quiet Skagen interiors.",
+      "dimensions": "50 × 70 cm",
+      "material": "240gsm Uncoated Ivory Paper",
+      "stock": 45,
+      "imageUrl": "/src/assets/images/hero_sunlit_window_1797934717133.jpg",
+      "visual": {
+        "style": "impressionism",
+        "palette": [
+          "#91B3C9",
+          "#E7E1CF",
+          "#9CAE8E",
+          "#E3CA79"
+        ],
+        "motif": "arch"
+      },
+      "featured": true,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-4",
+      "title": "Leonardo da Vinci — Complete Paintings Monograph",
+      "artistName": "Leonardo da Vinci",
+      "category": "Art Books",
+      "price": 68,
+      "description": "Linen-bound hardcover volume presenting annotated high-resolution plates, notebook studies, and curatorial essays from Florence and Milan.",
+      "dimensions": "24 × 31 cm · 340 pages",
+      "material": "Natural Linen Hardcover · Satin Plates",
+      "stock": 32,
+      "imageUrl": "/src/assets/images/artist_leonardo_portrait_1797934718143.jpg",
+      "visual": {
+        "style": "renaissance",
+        "palette": [
+          "#283124",
+          "#6E5A3F",
+          "#B69D72",
+          "#171512"
+        ],
+        "motif": "figure"
+      },
+      "featured": true,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-5",
+      "title": "Renaissance Portraits — Curated Folio Box",
+      "artistName": "Various Masters",
+      "category": "Selected Collections",
+      "price": 145,
+      "description": "Numbered linen clamshell portfolio uniting six archival portrait plates by Leonardo, Botticelli, Raphael, and Vermeer with curator notes.",
+      "dimensions": "40 × 50 cm · Set of 6",
+      "material": "Archival Linen Clamshell · 6 Plates",
+      "stock": 14,
+      "imageUrl": "/src/assets/images/artwork_renaissance_portrait_1797934718690.jpg",
+      "visual": {
+        "style": "renaissance",
+        "palette": [
+          "#394235",
+          "#8C7452",
+          "#C9B38C",
+          "#1D1A16"
+        ],
+        "motif": "figure"
+      },
+      "featured": true,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-6",
+      "title": "The Great Wave — Woodblock Edition Poster",
+      "artistName": "Katsushika Hokusai",
+      "category": "Posters",
+      "price": 38,
+      "description": "Crisp Prussian-blue lithograph poster printed on textured bamboo-blend cotton paper honoring classic Edo printmaking.",
+      "dimensions": "45 × 60 cm",
+      "material": "220gsm Bamboo Blend Paper",
+      "stock": 52,
+      "imageUrl": null,
+      "visual": {
+        "style": "wave",
+        "palette": [
+          "#1E4970",
+          "#81A9BD",
+          "#EFE7D4",
+          "#C4AD88"
+        ],
+        "motif": "waves"
+      },
+      "featured": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-7",
+      "title": "The Kiss — Gold Foil Accent Print",
+      "artistName": "Gustav Klimt",
+      "category": "Art Prints",
+      "price": 98,
+      "description": "Rich archival pigment print enhanced with delicate warm metallic foil accents echoing Vienna Secession gilding.",
+      "dimensions": "50 × 50 cm",
+      "material": "300gsm Velvet Rag · Metallic Leaf",
+      "stock": 21,
+      "imageUrl": null,
+      "visual": {
+        "style": "goldleaf",
+        "palette": [
+          "#C49C3D",
+          "#EAD286",
+          "#566448",
+          "#2E261A"
+        ],
+        "motif": "geometric"
+      },
+      "featured": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-8",
+      "title": "The Architecture of Light — Impressionism Book",
+      "artistName": "Claude Monet & Contemporaries",
+      "category": "Art Books",
+      "price": 56,
+      "description": "Illustrated survey tracing Impressionist color theory across Giverny, Paris, and Skagen with essays and studio diagrams.",
+      "dimensions": "22 × 28 cm · 288 pages",
+      "material": "Sewn Soft-Touch Linen Cover",
+      "stock": 27,
+      "imageUrl": null,
+      "visual": {
+        "style": "watergarden",
+        "palette": [
+          "#7E9B89",
+          "#B9C8BE",
+          "#E7CBD1",
+          "#4C6458"
+        ],
+        "motif": "floral"
+      },
+      "featured": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-9",
+      "title": "Girl with a Pearl Earring — Canvas Print",
+      "artistName": "Johannes Vermeer",
+      "category": "Art Prints",
+      "price": 92,
+      "description": "Gallery-stretched museum cotton canvas capturing delicate Delft side light and ultramarine lapis richness.",
+      "dimensions": "40 × 50 cm",
+      "material": "380gsm Archival Stretched Canvas",
+      "stock": 16,
+      "imageUrl": null,
+      "visual": {
+        "style": "baroque",
+        "palette": [
+          "#1F4E7B",
+          "#DFBE5D",
+          "#EDE7DB",
+          "#181816"
+        ],
+        "motif": "figure"
+      },
+      "featured": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-10",
+      "title": "Dutch Golden Age — Exhibition Poster",
+      "artistName": "Rembrandt & Vermeer",
+      "category": "Posters",
+      "price": 36,
+      "description": "Minimalist typographic museum poster celebrating chiaroscuro portraiture and quiet seventeenth-century interiors.",
+      "dimensions": "50 × 70 cm",
+      "material": "230gsm Warm Matte Stock",
+      "stock": 40,
+      "imageUrl": null,
+      "visual": {
+        "style": "baroque",
+        "palette": [
+          "#2B2118",
+          "#A67A40",
+          "#D9B97E",
+          "#6D2F27"
+        ],
+        "motif": "arch"
+      },
+      "featured": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-11",
+      "title": "Surrealist Horizons — Collector Postcard Set",
+      "artistName": "Dalí, Kahlo & Magritte",
+      "category": "Selected Collections",
+      "price": 34,
+      "description": "Boxed suite of twenty-four thick cotton archival postcards featuring poetic Surrealist landscapes and portraits.",
+      "dimensions": "11 × 16 cm · 24 Cards",
+      "material": "350gsm Cotton Cardstock · Ribbon Box",
+      "stock": 60,
+      "imageUrl": null,
+      "visual": {
+        "style": "surrealism",
+        "palette": [
+          "#C8A675",
+          "#7EA2BA",
+          "#5E884E",
+          "#3C362E"
+        ],
+        "motif": "horizon"
+      },
+      "featured": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-12",
+      "title": "A History of Quiet Rooms — Museum Essay Book",
+      "artistName": "Curatorial Editorial Board",
+      "category": "Art Books",
+      "price": 48,
+      "description": "Thoughtful pocket monograph exploring sunlit windows, reading tables, and contemplative interiors from Vermeer to Hopper.",
+      "dimensions": "16 × 23 cm · 212 pages",
+      "material": "Exposed-Spine Archival Binding",
+      "stock": 35,
+      "imageUrl": null,
+      "visual": {
+        "style": "modern",
+        "palette": [
+          "#4A696E",
+          "#DFC58B",
+          "#8C6248",
+          "#E8E2D4"
+        ],
+        "motif": "arch"
+      },
+      "featured": false,
+      "createdAt": "2026-01-15T10:00:00.000Z"
+    }
+  ],
+  "favorites": [],
+  "carts": {},
+  "orders": [],
+  "adminClaimed": false
+}
